@@ -36,3 +36,5 @@ Quelle: Instagram @ankatec_gmbh, am 29.11.2026 heruntergeladen. Nutzung auf der 
 | ankatec-abbruch-presslufthammer | pexels.com/photo/16280528 |
 | ankatec-untergrund-fraesen | pexels.com/photo/39105478 |
 | ankatec-riss-im-beton | pexels.com/photo/29102198 |
+| ankatec-betonboden-fluegelglaetter-aussen | pexels.com/photo/31672890 |
+| ankatec-beton-einbau-bewehrung | pexels.com/photo/37733176 |
