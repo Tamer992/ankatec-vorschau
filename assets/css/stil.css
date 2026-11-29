@@ -409,3 +409,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .zahlen__liste > div:nth-child(3) { border-left: 0; padding-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .schnell { transform: none; } }
+
+/* Sprachumschalter */
+.sprache { font: 600 .8125rem/1 var(--titel); letter-spacing: .12em; text-decoration: none; padding: .55rem .35rem; border-bottom: 1px solid transparent; transition: border-color 200ms ease; }
+@media (hover: hover) and (pointer: fine) { .sprache:hover { border-bottom-color: currentColor; } }
+.menue__sprache a { font: 500 1rem/1 var(--fliess); color: var(--text-2); }
