@@ -362,3 +362,15 @@
   .refzeile, .refdaten, .kontaktband { grid-template-columns: 1fr; }
   .refzeile--gespiegelt .refzeile__bild { order: 0; }
 }
+
+/* Einsatzgebiet: Orte nach Bundesland */
+.regionen { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem clamp(2rem, 4vw, 4rem); align-items: start; }
+.region { padding-top: 1.5rem; border-top: 2px solid var(--blau); }
+.region h2 { font-size: clamp(1.5rem, 2vw, 2rem); }
+.region > p { margin-top: .75rem; color: var(--text-2); max-width: 40ch; }
+.region ul { margin-top: 1.5rem; border-top: 1px solid var(--linie); }
+.region a { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--linie); text-decoration: none; font: 500 1.125rem/1.3 var(--fliess); transition: color 200ms ease; }
+@media (hover: hover) and (pointer: fine) { .region a:hover { color: var(--blau); } .region a:hover .weitere__pfeil { transform: translateX(4px); } }
+.region .weitere__pfeil { color: var(--blau); transition: transform 380ms var(--aus); }
+@media (max-width: 1180px) { .regionen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .regionen { grid-template-columns: 1fr; } }
