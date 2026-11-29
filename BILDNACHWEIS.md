@@ -38,3 +38,35 @@ Quelle: Instagram @ankatec_gmbh, am 29.11.2026 heruntergeladen. Nutzung auf der 
 | ankatec-riss-im-beton | pexels.com/photo/29102198 |
 | ankatec-betonboden-fluegelglaetter-aussen | pexels.com/photo/31672890 |
 | ankatec-beton-einbau-bewehrung | pexels.com/photo/37733176 |
+
+## Neue Fotos für eigene Bilder je Seite (29.11.2026)
+
+| Datei | Quelle |
+|---|---|
+| ankatec-impraegnierung-versiegeln | pexels.com/photo/12534266 |
+| ankatec-untergrund-vorbereitet | unsplash.com/photos/lXJp_XFNJ9U (Craftsman Concrete Floors) |
+| ankatec-reinigung-kehrmaschine | unsplash.com/photos/ggcTlBbRhiI (giyofloor) |
+| ankatec-abbruch-beton-schneiden | unsplash.com/photos/t9eQm2y1tn8 |
+| ankatec-beton-einbau-fahrmischer | pexels.com/photo/37121400 |
+| ankatec-beton-glaetten-maschine | pexels.com/photo/37121398 |
+| ankatec-fugenschnitt-boden | pexels.com/photo/21366138 |
+| ankatec-beschichtung-auftragen-halle | unsplash.com/photos/vp0ffQcBqJ0 (Craftsman Concrete Floors) |
+| ankatec-hallenboden-fertig-glanz | unsplash.com/photos/3lkaszxWfGc (Craftsman Concrete Floors) |
+| ankatec-neue-halle-beschichtet | unsplash.com/photos/NADTQRbS0s4 (Craftsman Concrete Floors) |
+| ankatec-lagerhalle-glaenzender-boden | unsplash.com/photos/hnMqVv0EkRc (Craftsman Concrete Floors) |
+| ankatec-halle-stahlstuetzen-betonboden | pexels.com/photo/29482812 |
+| ankatec-lagerhalle-oberlicht | pexels.com/photo/3831826 |
+| ankatec-werkhalle-betonboden | pexels.com/photo/12771396 |
+| ankatec-werkstatt-betonboden | pexels.com/photo/17158671 |
+| ankatec-tiefgarage-beschichtet | pexels.com/photo/20251621 |
+| ankatec-fabrikhalle-fahrweg | pexels.com/photo/34718922 |
+| ankatec-produktion-gang-markierung | pexels.com/photo/34718930 |
+| ankatec-industriehalle-glasdach | pexels.com/photo/31771243 |
+| ankatec-beton-verteilen-aussen | pexels.com/photo/2219024 |
+| ankatec-beton-giessen-arbeiter | pexels.com/photo/34842259 |
+| ankatec-maschinenhalle-boden | pexels.com/photo/12951630 |
+| ankatec-parkdeck-betonboden | pexels.com/photo/103598 |
+| ankatec-parkflaeche-markierung | pexels.com/photo/8961732 |
+| ankatec-lagerhalle-polierter-beton | pexels.com/photo/36230768 |
+
+Nicht mehr verwendet: ankatec-untergrund-fraesen (Fugenschneider mit Turnschuhen, passte nicht zur Untergrundvorbereitung).
