@@ -309,3 +309,11 @@
   .vergleich__tabelle td + td { margin-top: .5rem; }
   .vergleich__tabelle td::before { content: attr(data-spalte); display: block; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-bottom: .15rem; }
 }
+
+/* Leistungskacheln auf Ortsseiten: fünf nebeneinander, ohne Text */
+.ortskacheln .index__schicht { margin-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+.kacheln--fuenf, .kacheln--fuenf:has(> li:nth-child(4)) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.kacheln--fuenf .kachel__text { padding: 1rem 1.1rem 1.2rem; }
+.kacheln--fuenf .kachel__titel { font-size: 1.125rem; }
+@media (max-width: 1180px) { .kacheln--fuenf, .kacheln--fuenf:has(> li:nth-child(4)) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .kacheln--fuenf, .kacheln--fuenf:has(> li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
