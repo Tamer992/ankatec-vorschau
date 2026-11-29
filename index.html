@@ -12,10 +12,10 @@
 <link rel="preload" href="assets/fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/ankatec-hallenboden-epoxid-glanz-1400.webp" imagesrcset="assets/img/ankatec-hallenboden-epoxid-glanz-800.webp 800w, assets/img/ankatec-hallenboden-epoxid-glanz-1400.webp 1400w, assets/img/ankatec-hallenboden-epoxid-glanz-2400.webp 2400w" imagesizes="100vw">
-<link rel="stylesheet" href="assets/css/stil.css?v=f42ae30c">
+<link rel="stylesheet" href="assets/css/stil.css?v=3d1">
 <script src="assets/js/lib/gsap.min.js" defer></script>
 <script src="assets/js/lib/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/seite.js?v=40607e35" defer></script>
+<script src="assets/js/seite.js?v=3d1" defer></script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
@@ -127,12 +127,13 @@
     </div>
 
     <div class="aufbau__raster">
-      <div class="schnitt" aria-hidden="true">
+      <div class="schnitt" aria-hidden="true" data-dreid="assets/js/boden3d.js?v=1">
         <div class="schnitt__buehne" data-schnitt>
           <div class="schnitt__lage schnitt__lage--schutz" data-lage="schuetzen"><span></span></div>
           <div class="schnitt__lage schnitt__lage--kern" data-lage="herstellen"><span></span></div>
           <div class="schnitt__lage schnitt__lage--grund" data-lage="vorbereiten"><span></span></div>
         </div>
+        <div class="schnitt__3d" data-schnitt-3d></div>
         <ol class="schnitt__legende">
           <li data-legende="schuetzen">Schützen und pflegen</li>
           <li data-legende="herstellen">Herstellen</li>

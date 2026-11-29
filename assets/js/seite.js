@@ -74,8 +74,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const markieren = (name) => {
     document.querySelectorAll('[data-lage]').forEach((l) => l.classList.toggle('ist-aktiv', l.dataset.lage === name));
     document.querySelectorAll('[data-legende]').forEach((l) => l.classList.toggle('ist-aktiv', l.dataset.legende === name));
+    document.dispatchEvent(new CustomEvent('schicht', { detail: name }));
   };
   markieren('vorbereiten');
+  // 3D-Schnitt erst nachladen, wenn der Abschnitt naht: Three.js ist groß und wird oben nicht gebraucht
+  new IntersectionObserver(([e], beob) => {
+    if (!e.isIntersecting) return;
+    beob.disconnect();
+    const s = document.createElement('script');
+    s.src = schnitt.dataset.dreid;
+    document.head.append(s);
+  }, { rootMargin: '900px 0px' }).observe(schnitt);
   document.querySelectorAll('[data-schicht]').forEach((s) => {
     new IntersectionObserver(([e]) => { if (e.isIntersecting) markieren(s.dataset.schicht); }, { rootMargin: '-45% 0px -45% 0px' }).observe(s);
   });
