@@ -317,3 +317,48 @@
 .kacheln--fuenf .kachel__titel { font-size: 1.125rem; }
 @media (max-width: 1180px) { .kacheln--fuenf, .kacheln--fuenf:has(> li:nth-child(4)) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .kacheln--fuenf, .kacheln--fuenf:has(> li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Referenzen: große Zeilen, abwechselnd gespiegelt */
+.refliste { max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand) var(--abschnitt); display: grid; gap: clamp(3rem, 7vw, 6rem); }
+.refzeile { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.refzeile--gespiegelt .refzeile__bild { order: 2; }
+.refzeile__bild { display: block; overflow: hidden; border-radius: var(--ecke); }
+.refzeile__bild img { width: 100%; aspect-ratio: 16/10; object-fit: cover; transition: transform 900ms var(--aus); }
+.refzeile__text { display: grid; gap: 1rem; justify-items: start; }
+.refzeile__ort { font-size: .875rem; color: var(--text-2); }
+.refzeile h2 a { text-decoration: none; transition: color 200ms ease; }
+.refzeile__text > p:not(.refzeile__ort) { color: var(--text-2); max-width: 52ch; }
+@media (hover: hover) and (pointer: fine) { .refzeile:hover .refzeile__bild img { transform: scale(1.03); } .refzeile h2 a:hover { color: var(--blau); } }
+
+.refdaten { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); }
+.refdaten__text { display: grid; gap: 1.1rem; font-size: 1.125rem; }
+.refdaten__text p + p { color: var(--text-2); }
+.refdaten__fakten { margin: 0; border-top: 1px solid var(--marine); }
+.refdaten__fakten > div { padding: .9rem 0; border-bottom: 1px solid var(--linie); }
+.refdaten__fakten dt { font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+.refdaten__fakten dd { margin: .25rem 0 0; font-weight: 500; }
+
+/* Über Ankatec: Ansprechpartner auf hellem Grund */
+.personenband { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); display: grid; gap: 1.5rem; }
+.personen--hell { border-top-color: var(--linie); margin-top: .5rem; }
+.personen--hell .person__rolle { color: var(--text-2); }
+.personen--hell .person__tel { border-bottom-color: var(--linie); }
+@media (hover: hover) and (pointer: fine) { .personen--hell .person__tel:hover { border-color: var(--blau); } }
+
+/* Kontakt: vier Wege nebeneinander */
+.kontaktband { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 3vw, 3rem); }
+.kontaktband__weg { display: grid; gap: .75rem; align-content: start; padding-top: 1.25rem; border-top: 2px solid var(--blau); }
+.kontaktband__weg h2 { font-size: clamp(1.3rem, 1.6vw, 1.6rem); }
+.kontaktband__weg p { color: var(--text-2); }
+.kontaktband__nummer { font: 600 clamp(1.25rem, 1.6vw, 1.6rem)/1.2 var(--fliess); color: var(--text); text-decoration: none; white-space: nowrap; }
+
+/* 404 */
+.fehler__text { margin-top: 1.5rem; max-width: 46ch; color: var(--text-2); font-size: 1.125rem; }
+.fehler__links { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin-top: 2rem; }
+.fehler__links a { font-weight: 600; color: var(--blau); text-decoration: none; border-bottom: 1px solid currentColor; }
+
+@media (max-width: 1180px) { .kontaktband { grid-template-columns: repeat(2, minmax(0, 1fr)); } .refdaten { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); } .refdaten__fakten { grid-column: 1 / -1; } }
+@media (max-width: 860px) {
+  .refzeile, .refdaten, .kontaktband { grid-template-columns: 1fr; }
+  .refzeile--gespiegelt .refzeile__bild { order: 0; }
+}
