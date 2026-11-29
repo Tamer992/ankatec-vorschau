@@ -12,10 +12,10 @@
 <link rel="preload" href="assets/fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/ankatec-hallenboden-epoxid-glanz-1400.webp" imagesrcset="assets/img/ankatec-hallenboden-epoxid-glanz-800.webp 800w, assets/img/ankatec-hallenboden-epoxid-glanz-1400.webp 1400w, assets/img/ankatec-hallenboden-epoxid-glanz-2400.webp 2400w" imagesizes="100vw">
-<link rel="stylesheet" href="assets/css/stil.css?v=e56918fe">
+<link rel="stylesheet" href="assets/css/stil.css?v=2c48bffa">
 <script src="assets/js/lib/gsap.min.js" defer></script>
 <script src="assets/js/lib/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/seite.js?v=b4bfc3bf" defer></script>
+<script src="assets/js/seite.js?v=9a4e2faf" defer></script>
 <link rel="canonical" href="https://www.ankatecgmbh.de/">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HomeAndConstructionBusiness","@id":"https://www.ankatecgmbh.de/#firma","name":"ANKATEC GmbH","url":"https://www.ankatecgmbh.de/","telephone":"+49 176 70745105","email":"info@ankatecgmbh.de","image":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","logo":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","address":{"@type":"PostalAddress","streetAddress":"Fruchtbahnhofstraße 3-15","postalCode":"68159","addressLocality":"Mannheim","addressRegion":"Baden-Württemberg","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Deutschland"}],"sameAs":["https://www.instagram.com/ankatec_gmbh/","https://www.tiktok.com/@ankatec.gmbh"]}]}</script>
 </head>
@@ -45,7 +45,6 @@
     </nav>
 
     <div class="kopf__aktion">
-      <a class="kopf__tel" href="tel:+4917670745105">0176 707 451 05</a>
       <a class="knopf knopf--klein" href="#anfrage"><span>Angebot anfragen</span><span class="knopf__pfeil" aria-hidden="true">→</span></a>
       <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="menue" data-menue-knopf>
         <span class="menue-knopf__a" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -208,6 +207,16 @@
     </ol>
   </section>
 
+  <section class="zahlen" aria-label="ANKATEC in Zahlen">
+    <!-- Platzhalterzahlen, vom Kunden bestätigen -->
+    <dl class="zahlen__liste">
+      <div class="zeigen"><dt>Jahre Erfahrung</dt><dd>12</dd></div>
+      <div class="zeigen"><dt>abgeschlossene Projekte</dt><dd>450<span>+</span></dd></div>
+      <div class="zeigen"><dt>Quadratmeter Boden</dt><dd>180.000<span>+</span></dd></div>
+      <div class="zeigen"><dt>Orte im Einsatzgebiet</dt><dd>17</dd></div>
+    </dl>
+  </section>
+
   <section class="ueber" id="ueber" aria-labelledby="ueber-titel">
     <div class="ueber__bild zeigen">
       <img src="assets/img/ankatec-bodenbeschichtung-halle-arbeiter-1600.webp" srcset="assets/img/ankatec-bodenbeschichtung-halle-arbeiter-900.webp 900w, assets/img/ankatec-bodenbeschichtung-halle-arbeiter-1600.webp 1600w" sizes="(min-width: 960px) 50vw, 100vw" width="1600" height="1067" alt="Arbeiter in Warnwesten beim Beschichten eines großen Hallenbodens" loading="lazy">
@@ -326,6 +335,7 @@
       </div>
       <div class="formular__fuss">
         <button class="knopf" type="submit"><span>Angebot anfragen</span><span class="knopf__pfeil" aria-hidden="true">→</span></button>
+        <p class="formular__zeit">Antwort innerhalb von 24 Stunden an Werktagen.</p>
         <p class="formular__info">Ihre Angaben nutzen wir nur für Ihre Anfrage. Mehr dazu in der <a href="datenschutz/">Datenschutzerklärung</a>.</p>
       </div>
       <p class="formular__erfolg" role="status" hidden data-erfolg>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt an info@ankatecgmbh.de.</p>
@@ -361,6 +371,7 @@
       <ul class="fuss__liste fuss__liste--orte">
         <li><a href="bodenbeschichtung-mannheim/">Mannheim</a></li><li><a href="bodenbeschichtung-ludwigshafen-am-rhein/">Ludwigshafen am Rhein</a></li><li><a href="bodenbeschichtung-heidelberg/">Heidelberg</a></li><li><a href="bodenbeschichtung-worms/">Worms</a></li><li><a href="bodenbeschichtung-darmstadt/">Darmstadt</a></li><li><a href="bodenbeschichtung-speyer/">Speyer</a></li><li><a href="bodenbeschichtung-frankenthal/">Frankenthal</a></li><li><a href="bodenbeschichtung-bad-duerkheim/">Bad Dürkheim</a></li><li><a href="bodenbeschichtung-neustadt-an-der-weinstrasse/">Neustadt an der Weinstraße</a></li><li><a href="bodenbeschichtung-kaiserslautern/">Kaiserslautern</a></li><li><a href="bodenbeschichtung-landau/">Landau</a></li><li><a href="bodenbeschichtung-heppenheim/">Heppenheim</a></li><li><a href="bodenbeschichtung-lampertheim/">Lampertheim</a></li><li><a href="bodenbeschichtung-weinheim/">Weinheim</a></li><li><a href="bodenbeschichtung-schwetzingen/">Schwetzingen</a></li><li><a href="bodenbeschichtung-wiesloch/">Wiesloch</a></li><li><a href="bodenbeschichtung-sinsheim/">Sinsheim</a></li>
       </ul>
+      <a class="fuss__mehr" href="einsatzgebiet/">Gesamtes Einsatzgebiet, auch bundesweit →</a>
     </div>
   </div>
 
@@ -373,6 +384,10 @@
       <li><a href="https://www.tiktok.com/@ankatec.gmbh" rel="noopener">TikTok</a></li>
     </ul>
   </div>
+  <nav class="schnell" aria-label="Schnellkontakt" data-schnell>
+    <a class="schnell__weg" href="tel:+4917670745105"><span class="schnell__art">Anrufen</span><span class="schnell__wert">0176 707 451 05</span></a>
+    <a class="schnell__weg schnell__weg--wa" href="https://wa.me/4917670745105" rel="noopener"><span class="schnell__art">WhatsApp</span><span class="schnell__wert">Fotos senden</span></a>
+  </nav>
 </footer>
 
 </body>

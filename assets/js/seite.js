@@ -167,4 +167,20 @@ document.addEventListener('DOMContentLoaded', () => {
     if (erstesFalsches) { erstesFalsches.focus(); return; }
     formular.querySelector('[data-erfolg]').hidden = false;
   });
+  // Kontaktleiste am Handy: erst nach dem Seitenkopf, weg bei Formular und Fuß
+  const schnell = document.querySelector('[data-schnell]');
+  if (schnell) {
+    const kopfBereich = wache || document.querySelector('main > section');
+    const stoerer = [document.getElementById('anfrage'), document.querySelector('.fuss__raster')].filter(Boolean);
+    const sichtbar = new Map();
+    const pruefen = () => {
+      const oben = sichtbar.get(kopfBereich) !== false;
+      schnell.classList.toggle('ist-da', !oben && !stoerer.some((el) => sichtbar.get(el)));
+    };
+    const io = new IntersectionObserver((eintraege) => {
+      eintraege.forEach((e) => sichtbar.set(e.target, e.isIntersecting));
+      pruefen();
+    });
+    [kopfBereich, ...stoerer].filter(Boolean).forEach((el) => io.observe(el));
+  }
 });
