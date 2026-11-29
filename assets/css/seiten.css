@@ -231,3 +231,37 @@
 .ausschnitt-50-70 { object-position: 50% 70%; }
 .ausschnitt-50-65 { object-position: 50% 65%; }
 .ausschnitt-50-55 { object-position: 50% 55%; }
+
+/* Abwechselnde Flächen in sehr hellem Blau (Vorgabe CAN MEDIA); Schatten und clip-path ziehen die Fläche auch bei begrenzter Breite bis an den Rand */
+.flaeche-blau { --flaeche: rgba(27, 93, 179, .07); background: var(--flaeche); box-shadow: 0 0 0 100vmax var(--flaeche); clip-path: inset(0 -100vmax); }
+.flaeche-blau.schritte, .flaeche-blau .weitere__titel { border-top: 0; }
+/* Jeder Abschnitt hat jetzt eine eigene Fläche und braucht oben Luft */
+.index, .ortsbezug, .beleg, .weitere { padding-top: var(--abschnitt); }
+.weitere__titel { padding-top: 0; border-top: 0; }
+
+/* Leistungsübersicht als Foto-Kacheln (Vorgabe CAN MEDIA) */
+.index .index__gruppe { display: block; padding-top: 0; border-top: 0; }
+.index .index__schicht { position: static; display: flex; align-items: center; gap: 1rem; font: 600 clamp(1.4rem, 2vw, 2rem)/1.1 var(--titel); color: var(--text); margin-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+.index .index__schicht::after { content: ""; flex: 1; height: 1px; background: var(--linie); }
+.kacheln { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); }
+.kacheln:has(> li:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.kachel__link { display: flex; flex-direction: column; height: 100%; background: #fff; border: 1px solid var(--linie); border-radius: var(--ecke); overflow: hidden; text-decoration: none; transition: border-color 300ms ease, transform 400ms var(--aus); }
+.kachel__bild { display: block; overflow: hidden; }
+.kachel__bild img { width: 100%; aspect-ratio: 4/3; object-fit: cover; transition: transform 900ms var(--aus); }
+.kachel__text { display: flex; flex-direction: column; flex: 1; gap: .6rem; padding: 1.4rem 1.4rem 1.5rem; }
+.kachel__titel { font: 600 clamp(1.25rem, 1.5vw, 1.5rem)/1.15 var(--titel); transition: color 200ms ease; }
+.kachel__satz { color: var(--text-2); font-size: 1rem; }
+.kachel__mehr { margin-top: auto; padding-top: .6rem; font-weight: 600; color: var(--blau); }
+.kachel__mehr span { display: inline-block; margin-left: .35rem; transition: transform 380ms var(--aus); }
+.kachel:nth-child(2) { transition-delay: 60ms; }
+.kachel:nth-child(3) { transition-delay: 120ms; }
+.kachel:nth-child(4) { transition-delay: 180ms; }
+@media (hover: hover) and (pointer: fine) {
+  .kachel__link:hover { border-color: var(--blau); transform: translateY(-3px); }
+  .kachel__link:hover .kachel__bild img { transform: scale(1.04); }
+  .kachel__link:hover .kachel__titel { color: var(--blau); }
+  .kachel__link:hover .kachel__mehr span { transform: translateX(4px); }
+}
+.kachel__link:active { transform: scale(0.99); }
+@media (max-width: 1180px) { .kacheln, .kacheln:has(> li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .kacheln, .kacheln:has(> li:nth-child(4)) { grid-template-columns: 1fr; } }

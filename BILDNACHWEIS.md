@@ -28,3 +28,11 @@ Quelle: Instagram @ankatec_gmbh, am 29.11.2026 heruntergeladen. Nutzung auf der 
 | ankatec-sichtestrich-ausstellung-hutthurm | instagram.com/p/DfYAwegkfZn (Bild 1, Hutthurm) |
 | ankatec-sichtestrich-fussbodenheizung-oberammergau | instagram.com/p/DdUmQJ3EfZH (Bild 4, Oberammergau) |
 | ankatec-hallenboden-maschinell-geglaettet-stephanskirchen | instagram.com/p/DUuCI67iB2C (zugeschnitten, Stephanskirchen) |
+
+## Weitere Stockfotos (Pexels-Lizenz, 29.11.2026)
+
+| Datei | Quelle |
+|---|---|
+| ankatec-abbruch-presslufthammer | pexels.com/photo/16280528 |
+| ankatec-untergrund-fraesen | pexels.com/photo/39105478 |
+| ankatec-riss-im-beton | pexels.com/photo/29102198 |
