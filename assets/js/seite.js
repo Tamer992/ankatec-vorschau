@@ -1,0 +1,117 @@
+document.documentElement.classList.add('js');
+
+document.addEventListener('DOMContentLoaded', () => {
+  const kopf = document.querySelector('[data-kopf]');
+  const start = document.getElementById('start');
+
+  // Kopf wird fest, sobald der Startbereich unter ihm verschwindet
+  new IntersectionObserver(([e]) => {
+    kopf.classList.toggle('ist-fest', !e.isIntersecting);
+    if (e.isIntersecting) document.querySelectorAll('.nav__link[aria-current]').forEach((a) => a.removeAttribute('aria-current'));
+  }, {
+    rootMargin: `-${kopf.offsetHeight}px 0px 0px 0px`
+  }).observe(start);
+
+  // Aufklappmenü Leistungen
+  const megaKnopf = document.querySelector('[data-mega-knopf]');
+  const mega = document.querySelector('[data-mega]');
+  let megaZu;
+  const megaSetzen = (offen) => {
+    clearTimeout(megaZu);
+    megaKnopf.setAttribute('aria-expanded', String(offen));
+    mega.hidden = !offen;
+    kopf.classList.toggle('ist-offen', offen);
+  };
+  megaKnopf.addEventListener('click', () => megaSetzen(mega.hidden));
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    [megaKnopf, mega].forEach((el) => {
+      el.addEventListener('mouseenter', () => megaSetzen(true));
+      el.addEventListener('mouseleave', () => { megaZu = setTimeout(() => megaSetzen(false), 180); });
+    });
+  }
+  mega.addEventListener('click', (e) => { if (e.target.closest('a')) megaSetzen(false); });
+
+  // Handy-Menü: Sprung erst nach dem Schließen, damit das Ziel nicht unter dem Menü liegt
+  const menueKnopf = document.querySelector('[data-menue-knopf]');
+  const menue = document.querySelector('[data-menue]');
+  const menueSetzen = (offen) => {
+    menueKnopf.setAttribute('aria-expanded', String(offen));
+    menue.hidden = !offen;
+    kopf.classList.toggle('ist-offen', offen);
+    document.body.style.overflow = offen ? 'hidden' : '';
+  };
+  menueKnopf.addEventListener('click', () => menueSetzen(menue.hidden));
+  menue.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    e.preventDefault();
+    menueSetzen(false);
+    requestAnimationFrame(() => document.querySelector(a.getAttribute('href'))?.scrollIntoView());
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (!mega.hidden) { megaSetzen(false); megaKnopf.focus(); }
+    if (!menue.hidden) { menueSetzen(false); menueKnopf.focus(); }
+  });
+  document.addEventListener('click', (e) => {
+    if (!mega.hidden && !e.target.closest('[data-mega], [data-mega-knopf]')) megaSetzen(false);
+  });
+
+  // Einblenden beim Scrollen
+  const einblenden = new IntersectionObserver((eintraege) => {
+    eintraege.forEach((e) => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('ist-da');
+      einblenden.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.zeigen, [data-ablauf]').forEach((el) => einblenden.observe(el));
+
+  // Bodenaufbau: Schichten fächern sich auf, die gelesene Schicht wird markiert
+  const schnitt = document.querySelector('.schnitt');
+  new IntersectionObserver(([e]) => schnitt.classList.toggle('ist-offen', e.isIntersecting), { threshold: 0.35 })
+    .observe(schnitt);
+  const markieren = (name) => {
+    document.querySelectorAll('[data-lage]').forEach((l) => l.classList.toggle('ist-aktiv', l.dataset.lage === name));
+    document.querySelectorAll('[data-legende]').forEach((l) => l.classList.toggle('ist-aktiv', l.dataset.legende === name));
+  };
+  markieren('vorbereiten');
+  document.querySelectorAll('[data-schicht]').forEach((s) => {
+    new IntersectionObserver(([e]) => { if (e.isIntersecting) markieren(s.dataset.schicht); }, { rootMargin: '-45% 0px -45% 0px' }).observe(s);
+  });
+
+  // Menüpunkt des sichtbaren Abschnitts markieren
+  const navLinks = [...document.querySelectorAll('.nav__link[href^="#"]')];
+  navLinks.forEach((a) => {
+    const ziel = document.querySelector(a.getAttribute('href'));
+    if (ziel) new IntersectionObserver((eintraege) => {
+      eintraege.forEach((e) => {
+        if (e.isIntersecting) navLinks.forEach((b) => b.setAttribute('aria-current', String(b === a)));
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' }).observe(ziel);
+  });
+
+  // Formular: Prüfung beim Absenden, Fehler unter dem Feld
+  const formular = document.querySelector('[data-formular]');
+  const regeln = [
+    ['f-name', (v) => v.trim().length > 1],
+    ['f-tel', (v) => v.replace(/\D/g, '').length >= 6],
+    ['f-mail', (v) => v === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)]
+  ];
+  formular.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let erstesFalsches = null;
+    regeln.forEach(([id, ok]) => {
+      const feld = document.getElementById(id);
+      const fehler = document.getElementById(id + '-fehler');
+      const gut = ok(feld.value);
+      feld.setAttribute('aria-invalid', String(!gut));
+      if (gut) feld.removeAttribute('aria-describedby'); else feld.setAttribute('aria-describedby', fehler.id);
+      fehler.hidden = gut;
+      if (!gut && !erstesFalsches) erstesFalsches = feld;
+    });
+    if (erstesFalsches) { erstesFalsches.focus(); return; }
+    formular.querySelector('[data-erfolg]').hidden = false;
+  });
+});
