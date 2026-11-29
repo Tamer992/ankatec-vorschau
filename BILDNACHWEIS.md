@@ -18,3 +18,14 @@ Logo: vom Kunden (ANKATEC GmbH), unverändert zugeschnitten.
 Schriften: Saira Semi Condensed und IBM Plex Sans, SIL Open Font License (assets/fonts/LICENSE-*.txt).
 
 GSAP 3.15.1 mit ScrollTrigger (assets/js/lib), GSAP Standard License, kostenlos auch gewerblich.
+
+## Eigene Fotos und Videos von Ankatec (Entwurf, Freigabe vom Kunden offen)
+
+Quelle: Instagram @ankatec_gmbh, am 29.11.2026 heruntergeladen. Nutzung auf der Webseite erst nach Freigabe durch Ankatec.
+
+| Datei | Beitrag |
+|---|---|
+| ankatec-sichtestrich-ausstellung-hutthurm | instagram.com/p/DfYAwegkfZn (Bild 1, Hutthurm) |
+| ankatec-sichtestrich-fussbodenheizung-oberammergau | instagram.com/p/DdUmQJ3EfZH (Bild 4, Oberammergau) |
+| ankatec-hallenboden-maschinell-geglaettet-stephanskirchen | instagram.com/p/DUuCI67iB2C (zugeschnitten, Stephanskirchen) |
+| ankatec-fluegelglaetter-estrich-glaetten (Video und Standbild) | instagram.com/reel/DcgtC1aIo7g (Sekunde 16,2 bis 20,6, ohne Ton, quadratisch) |
