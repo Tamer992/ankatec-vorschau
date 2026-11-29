@@ -118,12 +118,6 @@ document.addEventListener('DOMContentLoaded', () => {
     schritte.forEach((li) => li.classList.add('ist-erreicht'));
   }
 
-  // Baustellen-Video läuft nur, solange es zu sehen ist; bei reduzierter Bewegung bleibt das Standbild
-  if (!ruhig) {
-    document.querySelectorAll('[data-video]').forEach((v) => {
-      new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold: 0.25 }).observe(v);
-    });
-  }
   // Menüpunkt des sichtbaren Abschnitts markieren
   const navLinks = [...document.querySelectorAll('.nav__link[href^="#"]')];
   navLinks.forEach((a) => {

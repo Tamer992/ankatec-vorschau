@@ -28,4 +28,3 @@ Quelle: Instagram @ankatec_gmbh, am 29.11.2026 heruntergeladen. Nutzung auf der 
 | ankatec-sichtestrich-ausstellung-hutthurm | instagram.com/p/DfYAwegkfZn (Bild 1, Hutthurm) |
 | ankatec-sichtestrich-fussbodenheizung-oberammergau | instagram.com/p/DdUmQJ3EfZH (Bild 4, Oberammergau) |
 | ankatec-hallenboden-maschinell-geglaettet-stephanskirchen | instagram.com/p/DUuCI67iB2C (zugeschnitten, Stephanskirchen) |
-| ankatec-fluegelglaetter-estrich-glaetten (Video und Standbild) | instagram.com/reel/DcgtC1aIo7g (Sekunde 16,2 bis 20,6, ohne Ton, quadratisch) |

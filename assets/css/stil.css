@@ -170,7 +170,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .schicht__leistungen a:hover::before { transform: scaleX(1); }
 }
 .schicht__bild { margin-top: 2rem; width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--ecke); }
-.schicht__video { display: block; height: auto; aspect-ratio: 1; background: var(--beton); }
 
 /* Projekte */
 .projekte { background: var(--beton); padding: var(--abschnitt) var(--rand); }
