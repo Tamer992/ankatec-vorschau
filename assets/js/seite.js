@@ -5,7 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const wache = document.querySelector('[data-wache]');
 
   // Kopf wird fest, sobald der Startbereich unter ihm verschwindet
-  new IntersectionObserver(([e]) => {
+  if (!wache) kopf.classList.add('ist-fest');
+  else new IntersectionObserver(([e]) => {
     kopf.classList.toggle('ist-fest', !e.isIntersecting);
     if (e.isIntersecting) document.querySelectorAll('.nav__link[aria-current]').forEach((a) => a.removeAttribute('aria-current'));
   }, {
@@ -71,6 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Bodenaufbau: die gelesene Schicht wird markiert und hebt sich an
   const schnitt = document.querySelector('.schnitt');
   const buehne = document.querySelector('[data-schnitt]');
+  if (schnitt) {
   const markieren = (name) => {
     document.querySelectorAll('[data-lage]').forEach((l) => l.classList.toggle('ist-aktiv', l.dataset.lage === name));
     document.querySelectorAll('[data-legende]').forEach((l) => l.classList.toggle('ist-aktiv', l.dataset.legende === name));
@@ -89,11 +91,12 @@ document.addEventListener('DOMContentLoaded', () => {
     new IntersectionObserver(([e]) => { if (e.isIntersecting) markieren(s.dataset.schicht); }, { rootMargin: '-45% 0px -45% 0px' }).observe(s);
   });
 
+  }
   const ablauf = document.querySelector('[data-ablauf]');
-  const schritte = [...ablauf.children];
+  const schritte = ablauf ? [...ablauf.children] : [];
   const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  if (window.gsap && window.ScrollTrigger && !ruhig) {
+  if (schnitt && ablauf && window.gsap && window.ScrollTrigger && !ruhig) {
     gsap.registerPlugin(ScrollTrigger);
     document.documentElement.classList.add('js-gsap');
     einblenden.unobserve(ablauf);
@@ -113,11 +116,24 @@ document.addEventListener('DOMContentLoaded', () => {
         onUpdate: (st) => schritte.forEach((li, i) => li.classList.toggle('ist-erreicht', st.progress >= i / schritte.length + 0.01))
       }
     });
-  } else {
+  } else if (schnitt) {
     new IntersectionObserver(([e]) => schnitt.classList.toggle('ist-offen', e.isIntersecting), { threshold: 0.35 }).observe(schnitt);
     schritte.forEach((li) => li.classList.add('ist-erreicht'));
   }
 
+  // Folge Industrieboden: der gelesene Schritt zeigt sein Bild
+  document.querySelectorAll('[data-schritt]').forEach((li) => {
+    new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      document.querySelectorAll('[data-schritt]').forEach((x) => x.classList.toggle('ist-aktiv', x === li));
+      document.querySelectorAll('[data-bild]').forEach((f) => f.classList.toggle('ist-aktiv', f.dataset.bild === li.dataset.schritt));
+    }, { rootMargin: '-45% 0px -45% 0px' }).observe(li);
+  });
+  // Galerie: Pfeile blättern um ein Foto
+  const band = document.querySelector('[data-galerie]');
+  if (band) [['[data-galerie-vor]', 1], ['[data-galerie-zurueck]', -1]].forEach(([sel, r]) => {
+    document.querySelector(sel)?.addEventListener('click', () => band.scrollBy({ left: r * band.firstElementChild.offsetWidth, behavior: ruhig ? 'auto' : 'smooth' }));
+  });
   // Menüpunkt des sichtbaren Abschnitts markieren
   const navLinks = [...document.querySelectorAll('.nav__link[href^="#"]')];
   navLinks.forEach((a) => {
@@ -136,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ['f-tel', (v) => v.replace(/\D/g, '').length >= 6],
     ['f-mail', (v) => v === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)]
   ];
-  formular.addEventListener('submit', (e) => {
+  if (formular) formular.addEventListener('submit', (e) => {
     e.preventDefault();
     let erstesFalsches = null;
     regeln.forEach(([id, ok]) => {

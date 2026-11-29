@@ -1,0 +1,233 @@
+/* Unterseiten: ergänzt stil.css, gleiche Werte und Bausteine */
+.nav__link[aria-current="page"]::after { transform: scaleX(1); }
+
+.krumen ol { display: flex; flex-wrap: wrap; gap: .35rem .6rem; font-size: .875rem; color: var(--text-2); }
+.krumen li + li::before { content: "›"; margin-right: .6rem; color: var(--stahl); }
+.krumen a { text-decoration: none; transition: color 200ms ease; }
+@media (hover: hover) and (pointer: fine) { .krumen a:hover { color: var(--blau); } }
+
+.seitenkopf__titel { margin-top: 1.25rem; font-size: clamp(2.6rem, 5.2vw, 5.4rem); line-height: 1; letter-spacing: -0.015em; max-width: 15ch; }
+.seitenkopf__knoepfe { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 2.2rem; }
+.seitenkopf__titel, .seitenkopf__knoepfe, .krumen { animation: auftauchen 900ms var(--aus) both; }
+.seitenkopf__titel { animation-delay: 60ms; }
+.seitenkopf__knoepfe { animation-delay: 140ms; }
+
+.knopf--rand { background: transparent; color: var(--marine); box-shadow: inset 0 0 0 1px var(--marine); }
+.knopf--rand::before { background: var(--marine); }
+@media (hover: hover) and (pointer: fine) { .knopf--rand:hover { color: #fff; } }
+
+/* Seitenkopf als Band mit Fotostreifen (Leistungsübersicht) */
+.seitenkopf--band { padding-top: calc(var(--kopf-h) + clamp(2.5rem, 7vh, 5rem)); }
+.seitenkopf--band .seitenkopf__innen, .seitenkopf--schrift .seitenkopf__innen { max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand); }
+.seitenkopf__streifen { margin-top: clamp(2.5rem, 5vw, 4rem); height: clamp(220px, 36vh, 420px); overflow: hidden; }
+.seitenkopf__streifen img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.05); animation: start-bild 1400ms var(--aus) forwards; }
+
+/* Seitenkopf geteilt: Text links, Foto rechts (Sichtestrich) */
+.seitenkopf--geteilt { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); min-height: min(100svh, 1000px); }
+.seitenkopf--geteilt .seitenkopf__text { display: flex; flex-direction: column; justify-content: center; padding: calc(var(--kopf-h) + 3rem) var(--rand) clamp(3rem, 8vh, 6rem); }
+.seitenkopf__foto { position: relative; overflow: hidden; background: var(--beton); }
+.seitenkopf__foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.05); animation: start-bild 1400ms var(--aus) forwards; }
+
+/* Seitenkopf als Vollbild (Industriefußböden) */
+.seitenkopf--foto { position: relative; display: flex; align-items: flex-end; min-height: min(88svh, 1000px); background: var(--marine); color: #fff; overflow: hidden; }
+.seitenkopf__bild, .seitenkopf__bild img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.seitenkopf__bild img { object-fit: cover; transform: scale(1.05); animation: start-bild 1400ms var(--aus) forwards; }
+.seitenkopf--foto::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(7,20,48,.72) 0%, rgba(7,20,48,.18) 26%, rgba(7,20,48,.35) 45%, rgba(7,20,48,.78) 65%, rgba(7,20,48,.92) 100%), linear-gradient(90deg, rgba(7,20,48,.45) 0%, rgba(7,20,48,0) 60%); }
+.seitenkopf--foto .seitenkopf__innen { position: relative; z-index: 2; width: 100%; max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand) clamp(3rem, 9vh, 6.5rem); }
+.seitenkopf--foto .krumen ol { color: rgba(255,255,255,.8); }
+.seitenkopf--foto .krumen li + li::before { color: rgba(255,255,255,.55); }
+
+/* Seitenkopf nur Schrift (Ortsseiten, Recht) */
+.seitenkopf--schrift { padding: calc(var(--kopf-h) + clamp(3rem, 9vh, 6.5rem)) 0 clamp(2.5rem, 5vw, 4rem); }
+.seitenkopf--schrift .seitenkopf__titel { max-width: 18ch; }
+.seitenkopf__fakten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2rem; margin: clamp(2.5rem, 5vw, 4rem) 0 0; padding-top: 1.75rem; border-top: 1px solid var(--linie); max-width: 64rem; animation: auftauchen 900ms var(--aus) 200ms both; }
+.seitenkopf__fakten dt { font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-bottom: .4rem; }
+.seitenkopf__fakten dd { margin: 0; font-weight: 500; }
+.seitenkopf__fakten a { text-decoration: none; white-space: nowrap; border-bottom: 1px solid var(--linie); transition: border-color 200ms ease; }
+@media (hover: hover) and (pointer: fine) { .seitenkopf__fakten a:hover { border-color: var(--blau); } }
+.seitenkopf--knapp { padding-bottom: 1rem; }
+
+.ortsfoto img { width: 100%; height: clamp(260px, 48vh, 600px); object-fit: cover; }
+
+/* Einleitungen */
+.einleitung { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); }
+.einleitung--zwei { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 7rem); align-items: end; }
+.einleitung__gross { font: 500 clamp(1.45rem, 2.3vw, 2.35rem)/1.32 var(--titel); max-width: 34ch; }
+.einleitung__klein { color: var(--text-2); font-size: 1.125rem; max-width: 52ch; }
+.einleitung--spalte { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(2rem, 6vw, 7rem); }
+.einleitung__text { display: grid; gap: 1.25rem; font-size: 1.1875rem; max-width: 62ch; }
+.einleitung__text p:last-child { color: var(--text-2); }
+.einleitung--band { max-width: none; background: var(--beton); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 7rem); align-items: start; }
+.einleitung--band > * { max-width: calc(var(--breite) / 2); }
+.einleitung__aussage { font-size: clamp(1.9rem, 3.3vw, 3.4rem); line-height: 1.08; max-width: 20ch; }
+.einleitung--band .einleitung__text { font-size: 1.125rem; }
+
+/* Galerie mit echten Fotos (Sichtestrich) */
+.galerie { padding: 0 0 var(--abschnitt); }
+.galerie__kopf { max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 1.5rem clamp(2rem, 5vw, 5rem); align-items: end; }
+.galerie__kopf p { color: var(--text-2); max-width: 46ch; }
+.galerie__steuer { display: flex; gap: .5rem; }
+.galerie__knopf { width: 52px; height: 52px; border: 1px solid var(--marine); border-radius: var(--ecke); background: transparent; color: var(--marine); font: 500 1.125rem/1 var(--fliess); cursor: pointer; transition: background-color 250ms ease, color 250ms ease, transform 160ms var(--aus); }
+.galerie__knopf:active { transform: scale(0.96); }
+@media (hover: hover) and (pointer: fine) { .galerie__knopf:hover { background: var(--marine); color: #fff; } }
+.galerie__band { display: flex; gap: clamp(.75rem, 1.5vw, 1.5rem); margin-top: clamp(2rem, 4vw, 3.5rem); padding: 0 var(--rand) 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--rand); scrollbar-width: thin; overscroll-behavior-x: contain; }
+.galerie__band:focus-visible { outline-offset: -2px; }
+.galerie__bild { flex: 0 0 min(46vw, 860px); scroll-snap-align: start; }
+.galerie__bild img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--ecke); }
+
+/* Arbeitsschritte mit stehendem Foto (Sichtestrich) */
+.schritte { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(2.5rem, 6vw, 7rem); align-items: start; border-top: 1px solid var(--linie); }
+.schritte__foto { position: sticky; top: calc(var(--kopf-h) + 2.5rem); }
+.schritte__foto img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--ecke); }
+.schritte__ort { margin-top: .9rem; font-size: .875rem; color: var(--text-2); }
+.schritte__liste { margin-top: clamp(2rem, 4vw, 3rem); }
+.schritte__liste li { display: grid; grid-template-columns: minmax(9rem, .8fr) 2fr; gap: 1rem 2rem; padding: 1.6rem 0; border-top: 1px solid var(--linie); }
+.schritte__liste h3 { font-size: clamp(1.25rem, 1.5vw, 1.5rem); }
+.schritte__liste p { color: var(--text-2); }
+
+/* Vorteile als Zeilen */
+.vorteile { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); }
+.vorteile__liste { margin-top: clamp(2rem, 4vw, 3.5rem); border-top: 1px solid var(--marine); }
+.vorteile__liste > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 1rem 3rem; padding: 1.8rem 0; border-bottom: 1px solid var(--linie); }
+.vorteile__liste dt { font: 600 clamp(1.35rem, 1.9vw, 1.9rem)/1.15 var(--titel); }
+.vorteile__liste dd { margin: 0; color: var(--text-2); font-size: 1.125rem; max-width: 58ch; }
+.vorteile__zusatz { margin-top: 2rem; max-width: 70ch; color: var(--text-2); }
+
+/* Vorteile als Gegenüberstellung (Industrie) */
+.vorteile--gegen { max-width: none; background: var(--beton); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(2rem, 6vw, 7rem); }
+.vorteile--gegen h2 { position: sticky; top: calc(var(--kopf-h) + 2.5rem); align-self: start; max-width: 14ch; }
+.vorteile__tabelle { margin: 0; }
+.vorteile__tabelle > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: .75rem 2.5rem; padding: 1.6rem 0; border-top: 1px solid rgba(11,30,66,.18); }
+.vorteile__tabelle > div:last-child { border-bottom: 1px solid rgba(11,30,66,.18); }
+.vorteile__tabelle dt { font-weight: 600; font-size: 1.125rem; }
+.vorteile__tabelle dd { margin: 0; color: var(--text-2); }
+
+/* Aussage auf Marine */
+.aussage { background: var(--marine); color: #fff; padding: var(--abschnitt) var(--rand); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 7rem); }
+.aussage__titel { max-width: 16ch; }
+.aussage__text { display: grid; gap: 1.25rem; color: rgba(255,255,255,.84); font-size: 1.125rem; max-width: 56ch; }
+.aussage__text a { color: #fff; text-decoration-color: rgba(255,255,255,.5); }
+
+/* Kurzer Ablauf */
+.ablauf-kurz { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand) calc(var(--abschnitt) * .5); }
+.ablauf-kurz__liste { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin-top: clamp(2rem, 4vw, 3rem); }
+.ablauf-kurz__liste li { padding-top: 1.25rem; border-top: 2px solid var(--blau); color: var(--text-2); }
+.ablauf-kurz__liste strong { display: block; margin-bottom: .5rem; color: var(--text); font: 600 1.35rem/1.2 var(--titel); }
+
+.ablauf-zeile { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand) calc(var(--abschnitt) * .5); display: grid; grid-template-columns: minmax(10rem, 1fr) 3fr; gap: 2rem; }
+.ablauf-zeile h2 { font-size: clamp(1.6rem, 2.2vw, 2.2rem); }
+.ablauf-zeile__liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3rem; margin: 0; }
+.ablauf-zeile__liste > div { padding: 1.25rem 0; border-top: 1px solid var(--linie); }
+.ablauf-zeile__liste dt { font-weight: 600; }
+.ablauf-zeile__liste dd { margin: .3rem 0 0; color: var(--text-2); }
+
+.gebiet--leistung, .gebiet--ort { padding-top: calc(var(--abschnitt) * .6); }
+
+/* Weitere Leistungen */
+.weitere { max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand) var(--abschnitt); }
+.weitere__titel { font-size: clamp(1.6rem, 2.2vw, 2.2rem); padding-top: calc(var(--abschnitt) * .6); border-top: 1px solid var(--linie); }
+.weitere__raster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem clamp(2rem, 4vw, 4rem); margin-top: 2rem; }
+.weitere__schicht { font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-bottom: .5rem; }
+.weitere a { position: relative; display: flex; justify-content: space-between; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid var(--linie); text-decoration: none; font-weight: 500; transition: color 200ms ease; }
+.weitere__pfeil { color: var(--blau); transition: transform 380ms var(--aus); }
+@media (hover: hover) and (pointer: fine) { .weitere a:hover { color: var(--blau); } .weitere a:hover .weitere__pfeil { transform: translateX(4px); } }
+
+/* Leistungsübersicht als Register */
+.index { max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand) var(--abschnitt); }
+.index__gruppe { display: grid; grid-template-columns: minmax(10rem, 1fr) 3fr; gap: 1rem 2rem; padding-top: 1.75rem; border-top: 1px solid var(--marine); }
+.index__gruppe + .index__gruppe { margin-top: clamp(3rem, 6vw, 5rem); }
+.index__schicht { font: 500 1rem/1.4 var(--fliess); color: var(--text-2); position: sticky; top: calc(var(--kopf-h) + 2rem); align-self: start; }
+.index__zeile { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr) auto; gap: .5rem 2.5rem; align-items: baseline; padding: 1.6rem 0; border-bottom: 1px solid var(--linie); text-decoration: none; }
+.index__liste li:first-child .index__zeile { padding-top: 0; }
+.index__name { font: 600 clamp(1.4rem, 2.2vw, 2.25rem)/1.1 var(--titel); transition: color 200ms ease; }
+.index__satz { color: var(--text-2); max-width: 54ch; }
+.index__pfeil { color: var(--blau); font-size: 1.25rem; transition: transform 380ms var(--aus); }
+.index__zeile::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--blau); transform: scaleX(0); transform-origin: left; transition: transform 500ms var(--aus); }
+@media (hover: hover) and (pointer: fine) {
+  .index__zeile:hover .index__name { color: var(--blau); }
+  .index__zeile:hover .index__pfeil { transform: translateX(6px); }
+  .index__zeile:hover::after { transform: scaleX(1); }
+}
+
+/* Entstehung als Folge mit stehendem Bild (Industrie) */
+.sequenz { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); }
+.sequenz__raster { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(2.5rem, 6vw, 7rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
+.sequenz__buehne { position: sticky; top: calc(var(--kopf-h) + 2.5rem); height: min(calc(100svh - var(--kopf-h) - 5rem), 760px); }
+.sequenz__bild { position: absolute; inset: 0; margin: 0; opacity: 0; transform: scale(1.02); transition: opacity 700ms var(--aus), transform 900ms var(--aus); }
+.sequenz__bild.ist-aktiv { opacity: 1; transform: none; }
+.sequenz__bild img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--ecke); }
+.sequenz__schritt { min-height: 62svh; display: flex; flex-direction: column; justify-content: center; padding: 2rem 0; border-top: 1px solid var(--linie); }
+.sequenz__schritt h3 { transition: color 300ms ease; }
+.sequenz__schritt p { margin-top: .9rem; max-width: 46ch; font-size: 1.125rem; color: var(--text-2); }
+.js .sequenz__schritt:not(.ist-aktiv) h3 { color: var(--stahl); }
+.sequenz__mobil { display: none; }
+
+/* Teilleistungen */
+.teile { max-width: var(--breite); margin: 0 auto; padding: var(--abschnitt) var(--rand); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(2rem, 6vw, 7rem); }
+.teile__kopf p { margin-top: 1.1rem; color: var(--text-2); max-width: 40ch; }
+.teile__liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; align-content: start; }
+.teile__liste a { position: relative; display: block; padding: 1.15rem 2rem 1.15rem 0; border-bottom: 1px solid var(--linie); text-decoration: none; font: 500 1.125rem/1.35 var(--fliess); transition: color 200ms ease; }
+.teile__liste a::after { content: "→"; position: absolute; right: .25rem; top: 50%; translate: 0 -50%; color: var(--blau); transition: transform 380ms var(--aus); }
+@media (hover: hover) and (pointer: fine) { .teile__liste a:hover { color: var(--blau); } .teile__liste a:hover::after { transform: translateX(4px); } }
+
+/* Beleg aus einer Referenz */
+.beleg { max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand) var(--abschnitt); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 7rem); align-items: center; }
+.beleg__foto img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: var(--ecke); }
+.beleg__text { display: grid; gap: 1.1rem; justify-items: start; }
+.beleg__text > p:not(.hinweis) { color: var(--text-2); font-size: 1.125rem; max-width: 48ch; }
+.textlink { font-weight: 600; color: var(--blau); text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 380ms var(--aus); padding-bottom: 2px; }
+@media (hover: hover) and (pointer: fine) { .textlink:hover { background-size: 100% 1px; } }
+
+/* Ortsbezug */
+.ortsbezug { max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand) var(--abschnitt); }
+.ortsbezug__raster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem clamp(2rem, 4vw, 4rem); margin-top: clamp(2rem, 4vw, 3.5rem); }
+.ortsbezug article { padding-top: 1.5rem; border-top: 1px solid var(--marine); }
+.ortsbezug article p { margin-top: .9rem; color: var(--text-2); }
+.ortsbezug article a { color: var(--text); text-decoration-color: var(--blau); }
+
+.ortsleistungen { background: var(--beton); padding: var(--abschnitt) var(--rand); }
+.ortsleistungen > * { max-width: var(--breite); margin-left: auto; margin-right: auto; }
+.ortsleistungen__raster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem clamp(2rem, 4vw, 4rem); margin-top: clamp(2rem, 4vw, 3rem); }
+.ortsleistungen h3 { font: 500 1rem/1.4 var(--fliess); color: var(--text-2); margin-bottom: .6rem; }
+.ortsleistungen a { display: block; padding: .8rem 0; border-bottom: 1px solid rgba(11,30,66,.16); text-decoration: none; font-weight: 500; transition: color 200ms ease, transform 300ms var(--aus); }
+@media (hover: hover) and (pointer: fine) { .ortsleistungen a:hover { color: var(--blau); transform: translateX(4px); } }
+
+.rechtstext { max-width: var(--breite); margin: 0 auto; padding: 2rem var(--rand) var(--abschnitt); min-height: 30vh; }
+
+@media (max-width: 1180px) {
+  .weitere__raster, .ortsbezug__raster, .ortsleistungen__raster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ablauf-kurz__liste { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 860px) {
+  .seitenkopf--geteilt { grid-template-columns: 1fr; min-height: 0; }
+  .seitenkopf--geteilt .seitenkopf__text { padding-bottom: 2.5rem; }
+  .seitenkopf__foto { aspect-ratio: 4/3; }
+  .seitenkopf--foto { min-height: min(86svh, 760px); }
+  .seitenkopf__knoepfe .knopf { flex: 1 1 100%; justify-content: space-between; }
+  .seitenkopf__fakten { grid-template-columns: 1fr; }
+  .einleitung--zwei, .einleitung--spalte, .einleitung--band, .aussage, .teile, .beleg, .vorteile--gegen, .ablauf-zeile, .index__gruppe { grid-template-columns: 1fr; }
+  .vorteile--gegen h2, .index__schicht { position: static; }
+  .galerie__kopf { grid-template-columns: 1fr; }
+  .galerie__steuer { display: none; }
+  .galerie__bild { flex-basis: 86vw; }
+  .schritte { grid-template-columns: 1fr; }
+  .schritte__foto { position: static; }
+  .schritte__liste li, .vorteile__liste > div, .vorteile__tabelle > div { grid-template-columns: 1fr; gap: .5rem; }
+  .ablauf-kurz__liste, .ablauf-zeile__liste, .teile__liste, .weitere__raster, .ortsbezug__raster, .ortsleistungen__raster { grid-template-columns: 1fr; }
+  .index__zeile { grid-template-columns: 1fr auto; }
+  .index__satz { grid-column: 1; }
+  .index__pfeil { grid-row: 1; grid-column: 2; }
+  .sequenz__raster { grid-template-columns: 1fr; }
+  .sequenz__buehne { display: none; }
+  .sequenz__mobil { display: block; margin-bottom: 1.25rem; }
+  .sequenz__mobil img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--ecke); }
+  .sequenz__schritt { min-height: 0; }
+  .js .sequenz__schritt:not(.ist-aktiv) h3 { color: inherit; }
+}
+
+/* Bildausschnitte als Klassen, Inline-Stile blockiert die CSP */
+.ausschnitt-40-60 { object-position: 40% 60%; }
+.ausschnitt-50-70 { object-position: 50% 70%; }
+.ausschnitt-50-65 { object-position: 50% 65%; }
+.ausschnitt-50-55 { object-position: 50% 55%; }
