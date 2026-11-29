@@ -68,10 +68,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }, { rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('.zeigen, [data-ablauf]').forEach((el) => einblenden.observe(el));
 
-  // Bodenaufbau: Schichten fächern sich auf, die gelesene Schicht wird markiert
+  // Bodenaufbau: die gelesene Schicht wird markiert und hebt sich an
   const schnitt = document.querySelector('.schnitt');
-  new IntersectionObserver(([e]) => schnitt.classList.toggle('ist-offen', e.isIntersecting), { threshold: 0.35 })
-    .observe(schnitt);
+  const buehne = document.querySelector('[data-schnitt]');
   const markieren = (name) => {
     document.querySelectorAll('[data-lage]').forEach((l) => l.classList.toggle('ist-aktiv', l.dataset.lage === name));
     document.querySelectorAll('[data-legende]').forEach((l) => l.classList.toggle('ist-aktiv', l.dataset.legende === name));
@@ -80,6 +79,35 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-schicht]').forEach((s) => {
     new IntersectionObserver(([e]) => { if (e.isIntersecting) markieren(s.dataset.schicht); }, { rootMargin: '-45% 0px -45% 0px' }).observe(s);
   });
+
+  const ablauf = document.querySelector('[data-ablauf]');
+  const schritte = [...ablauf.children];
+  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (window.gsap && window.ScrollTrigger && !ruhig) {
+    gsap.registerPlugin(ScrollTrigger);
+    document.documentElement.classList.add('js-gsap');
+    einblenden.unobserve(ablauf);
+
+    // Schichten fächern sich im Takt des Scrollens auf: der Aufbau erklärt sich beim Lesen
+    const offen = getComputedStyle(buehne).getPropertyValue('--offen').trim() || '104px';
+    gsap.fromTo(buehne, { '--abstand': '0px', '--dreh': '-48deg' }, {
+      '--abstand': offen, '--dreh': '-38deg', ease: 'none',
+      scrollTrigger: { trigger: '.aufbau__raster', start: 'top 85%', end: 'top 15%', scrub: 0.6 }
+    });
+
+    // Ablauf: Linie folgt dem Scrollen, erreichte Schritte füllen sich
+    gsap.fromTo(ablauf, { '--linie': 0 }, {
+      '--linie': 1, ease: 'none',
+      scrollTrigger: {
+        trigger: ablauf, start: 'top 72%', end: 'bottom 60%', scrub: 0.4,
+        onUpdate: (st) => schritte.forEach((li, i) => li.classList.toggle('ist-erreicht', st.progress >= i / schritte.length + 0.01))
+      }
+    });
+  } else {
+    new IntersectionObserver(([e]) => schnitt.classList.toggle('ist-offen', e.isIntersecting), { threshold: 0.35 }).observe(schnitt);
+    schritte.forEach((li) => li.classList.add('ist-erreicht'));
+  }
 
   // Menüpunkt des sichtbaren Abschnitts markieren
   const navLinks = [...document.querySelectorAll('.nav__link[href^="#"]')];

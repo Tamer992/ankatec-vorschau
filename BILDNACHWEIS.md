@@ -16,3 +16,5 @@ Fotos: Pexels-Lizenz bzw. Unsplash-Lizenz, gewerblich frei, ohne Namensnennung. 
 
 Logo: vom Kunden (ANKATEC GmbH), unverändert zugeschnitten.
 Schriften: Saira Semi Condensed und IBM Plex Sans, SIL Open Font License (assets/fonts/LICENSE-*.txt).
+
+GSAP 3.15.1 mit ScrollTrigger (assets/js/lib), GSAP Standard License, kostenlos auch gewerblich.
