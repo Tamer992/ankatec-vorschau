@@ -2,7 +2,7 @@ document.documentElement.classList.add('js');
 
 document.addEventListener('DOMContentLoaded', () => {
   const kopf = document.querySelector('[data-kopf]');
-  const start = document.getElementById('start');
+  const wache = document.querySelector('[data-wache]');
 
   // Kopf wird fest, sobald der Startbereich unter ihm verschwindet
   new IntersectionObserver(([e]) => {
@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.isIntersecting) document.querySelectorAll('.nav__link[aria-current]').forEach((a) => a.removeAttribute('aria-current'));
   }, {
     rootMargin: `-${kopf.offsetHeight}px 0px 0px 0px`
-  }).observe(start);
+  }).observe(wache);
 
   // Aufklappmenü Leistungen
   const megaKnopf = document.querySelector('[data-mega-knopf]');

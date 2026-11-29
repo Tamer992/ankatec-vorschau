@@ -102,6 +102,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .start__bild img { object-fit: cover; object-position: 50% 62%; transform: scale(1.06); animation: start-bild 1400ms var(--aus) forwards; }
 @keyframes start-bild { to { transform: scale(1); } }
 .start::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(7,20,48,.88) 0%, rgba(7,20,48,.74) 40%, rgba(7,20,48,.4) 58%, rgba(7,20,48,0) 76%), linear-gradient(90deg, rgba(7,20,48,.45) 0%, rgba(7,20,48,0) 55%); }
+/* Kopf wird fest, sobald der dunkle obere Teil des Startbilds vorbei ist */
+.start__wache { position: absolute; left: 0; top: 0; width: 1px; height: 30%; pointer-events: none; }
 .start__glanz { position: absolute; left: 0; right: 0; bottom: 0; height: 48%; z-index: 2; overflow: hidden; pointer-events: none; }
 .start__glanz::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 38%; background: linear-gradient(100deg, transparent 0%, rgba(255,255,255,0) 20%, rgba(255,255,255,.55) 50%, rgba(255,255,255,0) 80%, transparent 100%); mix-blend-mode: soft-light; transform: translateX(-110%) skewX(-18deg); animation: glanz 1700ms var(--inaus) 500ms forwards; }
 @keyframes glanz { to { transform: translateX(330%) skewX(-18deg); } }
@@ -124,8 +126,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .aufbau__kopf p { margin-top: 1.25rem; font-size: 1.1875rem; color: var(--text-2); max-width: 54ch; }
 .aufbau__raster { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 8rem); margin-top: clamp(3rem, 6vw, 6rem); }
 .schnitt { position: sticky; top: calc(var(--kopf-h) + 4vh); height: calc(100svh - var(--kopf-h) - 8vh); min-height: 460px; max-height: 760px; display: grid; grid-template-rows: auto auto; align-content: center; justify-items: center; gap: 4.5rem; }
-.schnitt__buehne { --s: clamp(190px, 19vw, 320px); --abstand: 26px; margin-top: 3rem; position: relative; width: var(--s); height: var(--s); margin: 0 auto; transform-style: preserve-3d; transform: rotateX(58deg) rotateZ(-42deg); }
-.schnitt.ist-offen .schnitt__buehne { --abstand: 104px; }
+.schnitt__buehne { --s: clamp(190px, 19vw, 320px); --offen: 104px; --abstand: 26px; margin-top: calc(var(--offen) * 1.75 + 2rem); position: relative; width: var(--s); height: var(--s); margin-left: auto; margin-right: auto; transform-style: preserve-3d; transform: rotateX(58deg) rotateZ(-42deg); }
+.schnitt.ist-offen .schnitt__buehne { --abstand: var(--offen); }
 .schnitt__lage { --dicke: 18px; position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 900ms var(--aus); }
 .schnitt__lage--grund { --dicke: 34px; transform: translateZ(0); background: #8f8986 url("../img/ankatec-betonoberflaeche-struktur-600.webp") center/cover; }
 .schnitt__lage--kern { --dicke: 26px; transform: translateZ(calc(var(--abstand) + 34px)); background: linear-gradient(135deg, #e9e5e3, #c9c3c0); }
@@ -254,11 +256,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .fuss a { text-decoration: none; transition: color 200ms ease; }
 @media (hover: hover) and (pointer: fine) { .fuss a:hover { color: #fff; } }
 .fuss__liste { display: grid; gap: .5rem; }
-.fuss__liste--orte { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem 1.5rem; }
+.fuss__liste--orte { display: block; columns: 3; column-gap: 1.5rem; }
+.fuss__liste--orte li { break-inside: avoid; margin-bottom: .5rem; }
 .fuss__unten { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-top: 1.75rem; border-top: 1px solid rgba(255,255,255,.14); font-size: .875rem; }
 .fuss__recht { display: flex; flex-wrap: wrap; gap: 1.5rem; }
 
-.rufleiste { display: none; }
 
 /* Tablet */
 @media (max-width: 1180px) {
@@ -290,7 +292,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Handy */
 @media (max-width: 860px) {
   :root { --kopf-h: 64px; }
-  body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
   .kopf__aktion .knopf { display: none; }
   .marke__zeichen { width: 42px; }
   .marke__schrift { width: 108px; }
@@ -301,8 +302,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .start__glanz { height: 32%; }
   .start__knoepfe .knopf { flex: 1 1 100%; justify-content: space-between; }
   .aufbau__raster { grid-template-columns: 1fr; }
-  .schnitt { position: relative; top: 0; height: auto; min-height: 0; padding: 3rem 0 1rem; gap: 2.5rem; }
-  .schnitt__buehne { --s: min(56vw, 260px); }
+  .schnitt { position: relative; top: 0; height: auto; min-height: 0; max-height: none; padding: 0 0 1rem; gap: 2.5rem; }
+  .schnitt__buehne { --s: min(50vw, 220px); --offen: 56px; }
   .schnitt__legende { display: none; }
   .schichten { padding: 0; gap: 4rem; }
   .projekte__raster { grid-template-columns: 1fr; }
@@ -322,12 +323,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .fuss__oben { flex-direction: column; align-items: flex-start; }
   .fuss__cta { justify-content: flex-start; }
   .fuss__raster { grid-template-columns: 1fr; }
-  .fuss__liste--orte { grid-template-columns: 1fr 1fr; }
-  .rufleiste { position: fixed; inset: auto 0 0; z-index: 48; display: grid; grid-template-columns: 1fr 1fr 1.2fr; background: var(--grund); box-shadow: 0 -1px 0 var(--linie); padding-bottom: env(safe-area-inset-bottom); }
-  .rufleiste a { display: flex; align-items: center; justify-content: center; min-height: 60px; text-decoration: none; font-weight: 600; font-size: .9688rem; transition: transform 160ms var(--aus); }
-  .rufleiste a + a { box-shadow: -1px 0 0 var(--linie); }
-  .rufleiste a:active { transform: scale(0.97); }
-  .rufleiste__haupt { background: var(--blau); color: #fff; }
+  .fuss__liste--orte { columns: 2; }
 }
 @media (max-width: 420px) {
   .feld--halb { grid-template-columns: 1fr; }
