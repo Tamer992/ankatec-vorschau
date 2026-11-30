@@ -77,7 +77,7 @@ Eigene Fotos der ANKATEC GmbH von instagram.com/ankatec_gmbh (auf Tamers Anweisu
 
 | Datei | Beitrag |
 | --- | --- |
-| ankatec-rosenberg-untergrund, -abziehen, -fertig | /p/DfscNs6FlPM/ (140 m² Industrieboden, Rosenberg) |
+| ankatec-rosenberg-untergrund, -mischer, -abziehen, -flaeche, -glaetten, -einbau, -fertig | /p/DfscNs6FlPM/ (140 m² Industrieboden, Rosenberg) |
 | ankatec-stephanskirchen-halle | /p/DUuCI67iB2C/ |
 
 Stockfotos:
