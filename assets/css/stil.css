@@ -428,3 +428,30 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .marke, .sprache { min-height: 44px; }
 .sprache { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; }
 @media (max-width: 860px) { .gebiet__satz a { padding-block: .45rem; } }
+
+/* Startseite: Projekt Rosenberg als Band mit drei Arbeitsschritten */
+.projektband { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr); gap: clamp(1.5rem, 3vw, 3.5rem); max-width: var(--breite); margin: clamp(2.5rem, 5vw, 4.5rem) auto 0; padding-top: clamp(2.5rem, 5vw, 4.5rem); border-top: 1px solid rgba(11,30,66,.18); text-decoration: none; }
+.js .projektband.zeigen { opacity: 1; transform: none; }
+.projektband__text { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; align-self: end; padding-bottom: 2.4rem; }
+.projektband__zahl { font: 600 clamp(3.5rem, 6vw, 6.5rem)/.95 var(--titel); font-variant-numeric: tabular-nums; color: var(--blau); margin: .4rem 0 .6rem; }
+.projektband__mehr { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; margin-top: .8rem; font-weight: 600; color: var(--blau); }
+.projektband__mehr span { transition: transform 380ms var(--aus); }
+.projektband__folge { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.75rem, 1.2vw, 1.25rem); }
+.projektband__schritt { display: grid; gap: .8rem; align-content: start; }
+.projektband__bild { display: block; overflow: hidden; border-radius: var(--ecke); }
+.projektband__bild img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; transition: opacity 900ms var(--aus), transform 900ms var(--aus); }
+.projektband__wort { padding-top: .7rem; border-top: 2px solid var(--blau); font-weight: 500; font-size: .9688rem; }
+.js .projektband:not(.ist-da) .projektband__bild img { opacity: 0; transform: scale(1.04); }
+.projektband__schritt:nth-child(2) img { transition-delay: 80ms; }
+.projektband__schritt:nth-child(3) img { transition-delay: 160ms; }
+@media (hover: hover) and (pointer: fine) {
+  .projektband:hover .projektband__bild img { transform: scale(1.035); transition-delay: 0ms; }
+  .projektband:hover .projektband__mehr span { transform: translateX(4px); }
+}
+@media (max-width: 960px) {
+  .projektband { grid-template-columns: 1fr; }
+  .projektband__text { padding-bottom: 0; }
+  .projektband__folge { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .projektband__schritt { flex: 0 0 72%; scroll-snap-align: start; }
+}
+@media (prefers-reduced-motion: reduce) { .projektband__bild img, .projektband:hover .projektband__bild img { transform: none; } }
