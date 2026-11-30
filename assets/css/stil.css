@@ -414,3 +414,17 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .sprache { font: 600 .8125rem/1 var(--titel); letter-spacing: .12em; text-decoration: none; padding: .55rem .35rem; border-bottom: 1px solid transparent; transition: border-color 200ms ease; }
 @media (hover: hover) and (pointer: fine) { .sprache:hover { border-bottom-color: currentColor; } }
 .menue__sprache a { font: 500 1rem/1 var(--fliess); color: var(--text-2); }
+
+/* Tippflächen mindestens 44 px */
+.kontaktwege dd a { display: inline-flex; align-items: center; min-height: 44px; }
+.menue__titel--link { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; font: 600 1.5rem/1.2 var(--titel); letter-spacing: 0; text-transform: none; color: var(--text); text-decoration: none; }
+.menue__titel--link span { color: var(--blau); }
+.aufbau__alle { margin-top: 2rem; }
+@media (max-width: 860px) {
+  .fuss__liste { gap: 0; }
+  .fuss__liste--orte li { margin-bottom: 0; }
+  .fuss__liste a, .fuss__recht a, .fuss__mehr, .fuss__raster p a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+.marke, .sprache { min-height: 44px; }
+.sprache { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; }
+@media (max-width: 860px) { .gebiet__satz a { padding-block: .45rem; } }

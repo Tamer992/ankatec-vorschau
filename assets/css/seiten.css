@@ -376,3 +376,37 @@
 @media (max-width: 760px) { .regionen { grid-template-columns: 1fr; } }
 .fehler__en { margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--linie); }
 .fehler__titel { font-size: clamp(1.75rem, 2.6vw, 2.5rem); line-height: 1.1; }
+
+/* Leistungsübersicht: Kacheln mit Foto, Titel, Satz und Knopf */
+.lkacheln { padding: calc(var(--abschnitt) * .5) var(--rand) var(--abschnitt); }
+.lkacheln__raster { --luecke: clamp(1rem, 2vw, 2rem); display: flex; flex-wrap: wrap; justify-content: center; gap: var(--luecke); max-width: 1440px; margin: 0 auto; }
+.lkachel { flex: 0 0 calc((100% - 2 * var(--luecke)) / 3); }
+.lkachel:nth-child(3n+2) { transition-delay: 60ms; }
+.lkachel:nth-child(3n) { transition-delay: 120ms; }
+.lkachel__link { display: flex; flex-direction: column; height: 100%; background: #fff; border: 1px solid var(--linie); border-radius: var(--ecke); overflow: hidden; text-align: center; text-decoration: none; box-shadow: 0 22px 44px -34px rgba(11,30,66,.45); transition: border-color 200ms ease, transform 300ms var(--aus); }
+.lkachel__bild { overflow: hidden; }
+.lkachel__bild img { display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; transition: transform 900ms var(--aus); }
+.lkachel__text { display: flex; flex-direction: column; flex: 1; align-items: center; gap: .8rem; padding: 1.6rem 1.5rem 1.75rem; }
+.lkachel__titel { font: 600 clamp(1.35rem, 1.7vw, 1.65rem)/1.15 var(--titel); text-wrap: balance; }
+.lkachel__satz { color: var(--text-2); font-size: 1rem; max-width: 40ch; text-wrap: pretty; }
+.lkachel__knopf { display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; padding: 0 1.6rem; background: var(--blau); color: #fff; border-radius: var(--ecke); font-weight: 600; transition: background-color 200ms ease; }
+@media (hover: hover) and (pointer: fine) {
+  .lkachel__link:hover { border-color: var(--blau); transform: translateY(-3px); }
+  .lkachel__link:hover img { transform: scale(1.04); }
+  .lkachel__link:hover .lkachel__knopf { background: var(--blau-tief); }
+}
+.lkachel__link:active { transform: scale(.99); }
+@media (max-width: 1000px) { .lkachel { flex-basis: calc((100% - var(--luecke)) / 2); } }
+@media (max-width: 640px) { .lkachel { flex-basis: 100%; } }
+@media (prefers-reduced-motion: reduce) { .lkachel__link, .lkachel__bild img { transition: border-color 200ms ease; } .lkachel__link:hover, .lkachel__link:hover img, .lkachel__link:active { transform: none; } }
+
+/* Teilleistungen ohne Link, mit Fachverweis */
+.teile__liste span { display: block; padding: 1.15rem 0; border-bottom: 1px solid var(--linie); font: 500 1.125rem/1.35 var(--fliess); }
+.teile__kopf .teile__fach { font-size: .9375rem; }
+.teile__fach a { display: inline-block; padding: .75rem 0; margin: -.75rem 0; color: var(--blau); text-decoration: underline; text-underline-offset: .2em; }
+
+/* Brotkrumen: Tippfläche 44 px */
+.krumen { margin-block: -.75rem; }
+.krumen ol { row-gap: 0; }
+.krumen li { display: flex; align-items: center; }
+.krumen a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }

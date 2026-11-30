@@ -22,11 +22,11 @@
 <link rel="preload" href="../../../assets/fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="../../../assets/img/ankatec-grundierung-betonboden-1400.webp" imagesrcset="../../../assets/img/ankatec-grundierung-betonboden-800.webp 800w, ../../../assets/img/ankatec-grundierung-betonboden-1400.webp 1400w" imagesizes="100vw">
-<link rel="stylesheet" href="../../../assets/css/stil.css?v=57c4d0cb">
-<link rel="stylesheet" href="../../../assets/css/seiten.css?v=ea62ff24">
+<link rel="stylesheet" href="../../../assets/css/stil.css?v=6c244ca7">
+<link rel="stylesheet" href="../../../assets/css/seiten.css?v=bbb795f6">
 <script src="../../../assets/js/lib/gsap.min.js" defer></script>
 <script src="../../../assets/js/lib/ScrollTrigger.min.js" defer></script>
-<script src="../../../assets/js/seite.js?v=9a4e2faf" defer></script>
+<script src="../../../assets/js/seite.js?v=91b1ffcc" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HomeAndConstructionBusiness","@id":"https://www.ankatecgmbh.de/#firma","name":"ANKATEC GmbH","url":"https://www.ankatecgmbh.de/en/","telephone":"+49 176 70745105","email":"info@ankatecgmbh.de","image":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","logo":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","address":{"@type":"PostalAddress","streetAddress":"Fruchtbahnhofstraße 3-15","postalCode":"68159","addressLocality":"Mannheim","addressRegion":"Baden-Württemberg","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Germany"}],"sameAs":["https://www.instagram.com/ankatec_gmbh/","https://www.tiktok.com/@ankatec.gmbh"]},{"@type":"Service","name":"Floor impregnation and sealing","serviceType":"Floor impregnation and sealing","description":"Impregnation, sealing and coating of concrete and screed floors against oil, water, de-icing salt and wear.","provider":{"@id":"https://www.ankatecgmbh.de/#firma"},"url":"https://www.ankatecgmbh.de/en/services/floor-sealing/","areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Germany"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How often does a concrete floor need impregnating?","acceptedAnswer":{"@type":"Answer","text":"That depends on use and cleaning. In garages and workshops we renew the impregnation after a few years, once water no longer beads off."}},{"@type":"Question","name":"Does an impregnated floor become slippery?","acceptedAnswer":{"@type":"Answer","text":"Impregnation barely changes the grip. With sealers and coatings we work in quartz sand for better grip."}},{"@type":"Question","name":"Can an old concrete floor still be impregnated?","acceptedAnswer":{"@type":"Answer","text":"Yes. After thorough cleaning and grinding, older concrete also absorbs the product."}},{"@type":"Question","name":"Is impregnation suitable for exposed screed?","acceptedAnswer":{"@type":"Answer","text":"Yes. It protects against stains and leaves the look of the exposed screed unchanged."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ankatecgmbh.de/en/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://www.ankatecgmbh.de/en/services/"},{"@type":"ListItem","position":3,"name":"Floor impregnation and sealing","item":"https://www.ankatecgmbh.de/en/services/floor-sealing/"}]}]}</script>
 </head>
 <body class="unterseite">
@@ -45,7 +45,7 @@
     <nav class="nav" aria-label="Main menu">
       <ul class="nav__liste">
         <li class="nav__mehr">
-          <button class="nav__link" type="button" aria-expanded="false" aria-controls="mega" data-mega-knopf aria-current="page">Services</button>
+          <a class="nav__link" href="../" aria-expanded="false" aria-controls="mega" data-mega-knopf aria-current="page">Services</a>
         </li>
         <li><a class="nav__link" href="../../projects/">Projects</a></li>
         <li><a class="nav__link" href="../../about-ankatec/">About Ankatec</a></li>
@@ -76,7 +76,7 @@
 
 <div class="menue" id="menue" hidden data-menue>
   <nav class="menue__innen" aria-label="Menu">
-    <p class="menue__titel">Services</p>
+    <a class="menue__titel menue__titel--link" href="../">Services <span aria-hidden="true">→</span></a>
     <ul class="menue__liste menue__liste--klein">
       <li><a href="../substrate-preparation/">Substrate preparation for concrete floors</a></li><li><a href="../demolition-and-removal/">Demolition and removal</a></li><li><a href="../joint-cutting-and-sealing/">Joint cutting and sealing</a></li><li><a href="../industrial-floors/">Industrial floors</a></li><li><a href="../concrete-floors/">Concrete floors</a></li><li><a href="../screeds/">Screeds of every kind</a></li><li><a href="../exposed-screed/">Exposed screed</a></li><li><a href="./">Floor impregnation and sealing</a></li><li><a href="../concrete-repair/">Concrete repair</a></li><li><a href="../industrial-floor-cleaning/">Industrial floor cleaning</a></li>
     </ul>
@@ -108,7 +108,12 @@
     <p class="einleitung__klein zeigen">ANKATEC impregnates and seals floors in garages, workshops, warehouses, halls and living spaces in Mannheim, the Rhine-Neckar area and across Germany. Beforehand we clean and grind the surface so the product can penetrate deeply.</p>
   </section>
 
-  <section class="vergleich" aria-labelledby="vergleich-titel">
+  <section class="teile teile--ohne" aria-labelledby="teilleistungen-titel">
+    <div class="teile__kopf"><h2 id="teilleistungen-titel" class="zeigen">Scope of work</h2><p class="zeigen">This work is part of our floor impregnation service.</p><p class="teile__fach">The <a href="https://deutsche-bauchemie.de/" rel="noopener">Deutsche Bauchemie</a> association provides background on materials for protection and repair.</p></div>
+    <ul class="teile__liste zeigen"><li><span>Cleaning and grinding the surface</span></li><li><span>Checking moisture</span></li><li><span>Applying the impregnation</span></li><li><span>Sealing</span></li><li><span>Synthetic resin coating</span></li><li><span>Renewing the protection</span></li></ul>
+  </section>
+
+  <section class="vergleich flaeche-blau" aria-labelledby="vergleich-titel">
     <div class="vergleich__kopf">
       <h2 id="vergleich-titel" class="zeigen">Impregnate, seal or coat</h2>
       <p class="zeigen">The three methods are often confused. They differ in how much they change the surface.</p>
@@ -118,7 +123,7 @@
     </div>
   </section>
 
-  <section class="begriffe flaeche-blau" aria-labelledby="schutz-titel">
+  <section class="begriffe" aria-labelledby="schutz-titel">
     <div class="begriffe__kopf">
       <h2 id="schutz-titel" class="zeigen">What the floor is protected against</h2>
       <p class="zeigen">The product we use depends on what the floor will be exposed to.</p>
@@ -126,7 +131,11 @@
     <ul class="begriffe__liste zeigen"><li>Motor oil</li><li>Hydraulic oil</li><li>Water and moisture</li><li>De-icing salt</li><li>Tyre marks</li><li>Dusting and dust</li><li>Coffee and red wine</li><li>Cleaning agents</li></ul>
   </section>
 
-  <section class="vorteile vorteile--zeilen" aria-labelledby="vorteile-titel">
+  <section class="bildband" aria-label="Photo">
+    <figure><img src="../../../assets/img/ankatec-versiegelung-rolle-1600.webp" srcset="../../../assets/img/ankatec-versiegelung-rolle-900.webp 900w, ../../../assets/img/ankatec-versiegelung-rolle-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Sealer being applied to concrete with a roller" loading="lazy"><figcaption>The roller spreads the protective agent evenly across the surface.</figcaption></figure>
+  </section>
+
+  <section class="vorteile vorteile--zeilen flaeche-blau" aria-labelledby="vorteile-titel">
     <h2 id="vorteile-titel" class="zeigen">What impregnation does in daily use</h2>
     <dl class="vorteile__liste"><div class="zeigen"><dt>Less dust</dt><dd>The top layer is hardened and the floor stops dusting.</dd></div><div class="zeigen"><dt>Easier cleaning</dt><dd>Dirt does not soak in and can be wiped up with a damp cloth.</dd></div><div class="zeigen"><dt>Longer service life</dt><dd>Water and de-icing salt attack the concrete less.</dd></div><div class="zeigen"><dt>Natural appearance</dt><dd>The floor keeps its look, with colour and texture still visible.</dd></div></dl>
   </section>

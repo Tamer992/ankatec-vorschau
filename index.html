@@ -12,10 +12,10 @@
 <link rel="preload" href="assets/fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/ankatec-hallenboden-epoxid-glanz-1400.webp" imagesrcset="assets/img/ankatec-hallenboden-epoxid-glanz-800.webp 800w, assets/img/ankatec-hallenboden-epoxid-glanz-1400.webp 1400w, assets/img/ankatec-hallenboden-epoxid-glanz-2400.webp 2400w" imagesizes="100vw">
-<link rel="stylesheet" href="assets/css/stil.css?v=57c4d0cb">
+<link rel="stylesheet" href="assets/css/stil.css?v=6c244ca7">
 <script src="assets/js/lib/gsap.min.js" defer></script>
 <script src="assets/js/lib/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/seite.js?v=9a4e2faf" defer></script>
+<script src="assets/js/seite.js?v=91b1ffcc" defer></script>
 <link rel="alternate" hreflang="de" href="https://www.ankatecgmbh.de/">
 <link rel="alternate" hreflang="en" href="https://www.ankatecgmbh.de/en/">
 <link rel="alternate" hreflang="x-default" href="https://www.ankatecgmbh.de/">
@@ -38,7 +38,7 @@
     <nav class="nav" aria-label="Hauptmenü">
       <ul class="nav__liste">
         <li class="nav__mehr">
-          <button class="nav__link" type="button" aria-expanded="false" aria-controls="mega" data-mega-knopf>Leistungen</button>
+          <a class="nav__link" href="leistungen/" aria-expanded="false" aria-controls="mega" data-mega-knopf>Leistungen</a>
         </li>
         <li><a class="nav__link" href="referenzen/">Referenzen</a></li>
         <li><a class="nav__link" href="ueber-ankatec/">Über Ankatec</a></li>
@@ -70,7 +70,7 @@
 
 <div class="menue" id="menue" hidden data-menue>
   <nav class="menue__innen" aria-label="Menü">
-    <p class="menue__titel">Leistungen</p>
+    <a class="menue__titel menue__titel--link" href="leistungen/">Leistungen <span aria-hidden="true">→</span></a>
     <ul class="menue__liste menue__liste--klein">
       <li><a href="leistungen/untergrundvorbereitung/">Untergrundvorbereitung für Betonböden</a></li><li><a href="leistungen/abbruch-und-entfernung/">Abbruch und Entfernung</a></li><li><a href="leistungen/fugenschneiden-und-verfugungen/">Fugenschneiden und Verfugungen</a></li><li><a href="leistungen/industriefussboeden/">Industriefußböden</a></li><li><a href="leistungen/betonboeden/">Betonböden</a></li><li><a href="leistungen/estriche/">Estriche aller Art</a></li><li><a href="leistungen/sichtestrich/">Sichtestrich</a></li><li><a href="leistungen/impraegnierungen/">Imprägnierungen von Böden</a></li><li><a href="leistungen/betonsanierung/">Betonsanierung</a></li><li><a href="leistungen/reinigung-von-industrieboeden/">Reinigung von Industrieböden</a></li>
     </ul>
@@ -114,6 +114,7 @@
     <div class="aufbau__kopf zeigen">
       <h2 id="aufbau-titel">Ein Boden hat drei Schichten. Wir übernehmen alle.</h2>
       <p>Vom Abbruch des alten Belags bis zur Versiegelung der fertigen Fläche. Sie haben einen Ansprechpartner für den ganzen Aufbau.</p>
+      <a class="knopf knopf--rand aufbau__alle" href="leistungen/"><span>Alle Leistungen ansehen</span><span class="knopf__pfeil" aria-hidden="true">→</span></a>
     </div>
 
     <div class="aufbau__raster">
@@ -136,9 +137,9 @@
           <h3>Vorbereiten</h3>
           <p>Ein Boden hält nur so gut wie sein Untergrund. Wir entfernen alte Beläge, schleifen und fräsen den Beton und schneiden Fugen dort, wo der Boden später arbeitet.</p>
           <ul class="schicht__leistungen">
-            <li><a href="#leistungen">Untergrundvorbereitung für Betonböden</a></li>
-            <li><a href="#leistungen">Abbruch und Entfernung</a></li>
-            <li><a href="#leistungen">Fugenschneiden und Verfugungen</a></li>
+            <li><a href="leistungen/untergrundvorbereitung/">Untergrundvorbereitung für Betonböden</a></li>
+            <li><a href="leistungen/abbruch-und-entfernung/">Abbruch und Entfernung</a></li>
+            <li><a href="leistungen/fugenschneiden-und-verfugungen/">Fugenschneiden und Verfugungen</a></li>
           </ul>
           <img class="schicht__bild" src="assets/img/ankatec-fugenschneiden-beton-800.webp" srcset="assets/img/ankatec-fugenschneiden-beton-800.webp 800w, assets/img/ankatec-fugenschneiden-beton-1400.webp 1400w" sizes="(min-width: 960px) 40vw, 100vw" width="1400" height="1884" alt="Arbeiter schneidet mit der Fugensäge eine Fuge in Beton" loading="lazy">
         </article>
@@ -148,8 +149,8 @@
           <p>Wir bauen die tragende Schicht. Betonböden und Industrieböden für Hallen und Lager, Estriche für jede Nutzung und Sichtestrich als fertige Oberfläche für Wohnräume, Läden und Büros.</p>
           <ul class="schicht__leistungen">
             <li><a href="leistungen/industriefussboeden/">Industriefußböden</a></li>
-            <li><a href="#leistungen">Betonböden</a></li>
-            <li><a href="#leistungen">Estriche aller Art</a></li>
+            <li><a href="leistungen/betonboeden/">Betonböden</a></li>
+            <li><a href="leistungen/estriche/">Estriche aller Art</a></li>
             <li><a href="leistungen/sichtestrich/">Sichtestrich</a></li>
           </ul>
           <img class="schicht__bild" src="assets/img/ankatec-estrich-abziehen-800.webp" srcset="assets/img/ankatec-estrich-abziehen-800.webp 800w, assets/img/ankatec-estrich-abziehen-1400.webp 1400w" sizes="(min-width: 960px) 40vw, 100vw" width="1400" height="933" alt="Frisch eingebrachter Beton wird mit der Rüttelbohle abgezogen" loading="lazy">
@@ -159,9 +160,9 @@
           <h3>Schützen und pflegen</h3>
           <p>Imprägnierungen schützen den Boden vor Öl, Wasser und Abrieb. Schäden im Beton sanieren wir, bevor sie wachsen. Mit der Reinigung behalten Industrieböden ihren Wert über viele Jahre.</p>
           <ul class="schicht__leistungen">
-            <li><a href="#leistungen">Imprägnierungen von Böden</a></li>
-            <li><a href="#leistungen">Betonsanierung</a></li>
-            <li><a href="#leistungen">Reinigung von Industrieböden</a></li>
+            <li><a href="leistungen/impraegnierungen/">Imprägnierungen von Böden</a></li>
+            <li><a href="leistungen/betonsanierung/">Betonsanierung</a></li>
+            <li><a href="leistungen/reinigung-von-industrieboeden/">Reinigung von Industrieböden</a></li>
           </ul>
           <img class="schicht__bild" src="assets/img/ankatec-grundierung-betonboden-800.webp" srcset="assets/img/ankatec-grundierung-betonboden-800.webp 800w, assets/img/ankatec-grundierung-betonboden-1400.webp 1400w" sizes="(min-width: 960px) 40vw, 100vw" width="1400" height="933" alt="Grundierung wird mit dem Besen auf einen Betonboden aufgetragen" loading="lazy">
         </article>

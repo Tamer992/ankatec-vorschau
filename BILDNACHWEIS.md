@@ -70,3 +70,20 @@ Quelle: Instagram @ankatec_gmbh, am 29.11.2026 heruntergeladen. Nutzung auf der 
 | ankatec-lagerhalle-polierter-beton | pexels.com/photo/36230768 |
 
 Nicht mehr verwendet: ankatec-untergrund-fraesen (Fugenschneider mit Turnschuhen, passte nicht zur Untergrundvorbereitung).
+
+## Stand 30.11.2026
+
+Eigene Fotos der ANKATEC GmbH von instagram.com/ankatec_gmbh (auf Tamers Anweisung):
+
+| Datei | Beitrag |
+| --- | --- |
+| ankatec-rosenberg-untergrund, -abziehen, -fertig | /p/DfscNs6FlPM/ (140 m² Industrieboden, Rosenberg) |
+| ankatec-stephanskirchen-halle | /p/DUuCI67iB2C/ |
+
+Stockfotos:
+
+| Datei | Quelle |
+| --- | --- |
+| ankatec-fugensaege-nassschnitt | pexels.com/photo/21366138 |
+| ankatec-versiegelung-rolle | pexels.com/photo/12534266 |
+| ankatec-flaechenreiniger-nass | images.unsplash.com/photo-1718152421680-d1580e843cc9 |

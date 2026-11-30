@@ -23,7 +23,16 @@ document.addEventListener('DOMContentLoaded', () => {
     mega.hidden = !offen;
     kopf.classList.toggle('ist-offen', offen);
   };
-  megaKnopf.addEventListener('click', () => megaSetzen(mega.hidden));
+  // Klick führt zur Übersicht; mit der Pfeiltaste öffnet sich das Menü für die Tastatur
+  megaKnopf.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowDown') return;
+    e.preventDefault();
+    megaSetzen(true);
+    mega.querySelector('a').focus();
+  });
+  mega.addEventListener('focusout', (e) => {
+    if (e.relatedTarget && !mega.contains(e.relatedTarget) && e.relatedTarget !== megaKnopf) megaSetzen(false);
+  });
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
     [megaKnopf, mega].forEach((el) => {
       el.addEventListener('mouseenter', () => megaSetzen(true));

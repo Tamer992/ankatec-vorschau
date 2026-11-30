@@ -12,10 +12,10 @@
 <link rel="preload" href="../assets/fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="../assets/img/ankatec-hallenboden-epoxid-glanz-1400.webp" imagesrcset="../assets/img/ankatec-hallenboden-epoxid-glanz-800.webp 800w, ../assets/img/ankatec-hallenboden-epoxid-glanz-1400.webp 1400w, ../assets/img/ankatec-hallenboden-epoxid-glanz-2400.webp 2400w" imagesizes="100vw">
-<link rel="stylesheet" href="../assets/css/stil.css?v=57c4d0cb">
+<link rel="stylesheet" href="../assets/css/stil.css?v=6c244ca7">
 <script src="../assets/js/lib/gsap.min.js" defer></script>
 <script src="../assets/js/lib/ScrollTrigger.min.js" defer></script>
-<script src="../assets/js/seite.js?v=9a4e2faf" defer></script>
+<script src="../assets/js/seite.js?v=91b1ffcc" defer></script>
 <link rel="alternate" hreflang="de" href="https://www.ankatecgmbh.de/">
 <link rel="alternate" hreflang="en" href="https://www.ankatecgmbh.de/en/">
 <link rel="alternate" hreflang="x-default" href="https://www.ankatecgmbh.de/">
@@ -38,7 +38,7 @@
     <nav class="nav" aria-label="Main menu">
       <ul class="nav__liste">
         <li class="nav__mehr">
-          <button class="nav__link" type="button" aria-expanded="false" aria-controls="mega" data-mega-knopf>Services</button>
+          <a class="nav__link" href="services/" aria-expanded="false" aria-controls="mega" data-mega-knopf>Services</a>
         </li>
         <li><a class="nav__link" href="projects/">Projects</a></li>
         <li><a class="nav__link" href="about-ankatec/">About Ankatec</a></li>
@@ -69,7 +69,7 @@
 
 <div class="menue" id="menue" hidden data-menue>
   <nav class="menue__innen" aria-label="Menu">
-    <p class="menue__titel">Services</p>
+    <a class="menue__titel menue__titel--link" href="services/">Services <span aria-hidden="true">→</span></a>
     <ul class="menue__liste menue__liste--klein">
       <li><a href="services/substrate-preparation/">Substrate preparation for concrete floors</a></li><li><a href="services/demolition-and-removal/">Demolition and removal</a></li><li><a href="services/joint-cutting-and-sealing/">Joint cutting and sealing</a></li><li><a href="services/industrial-floors/">Industrial floors</a></li><li><a href="services/concrete-floors/">Concrete floors</a></li><li><a href="services/screeds/">Screeds of every kind</a></li><li><a href="services/exposed-screed/">Exposed screed</a></li><li><a href="services/floor-sealing/">Floor impregnation and sealing</a></li><li><a href="services/concrete-repair/">Concrete repair</a></li><li><a href="services/industrial-floor-cleaning/">Industrial floor cleaning</a></li>
     </ul>
@@ -112,6 +112,7 @@
     <div class="aufbau__kopf zeigen">
       <h2 id="aufbau-titel">A floor has three layers. We handle all of them.</h2>
       <p>From breaking out the old covering to sealing the finished surface. You have one contact for the entire build-up.</p>
+      <a class="knopf knopf--rand aufbau__alle" href="services/"><span>View all services</span><span class="knopf__pfeil" aria-hidden="true">→</span></a>
     </div>
 
     <div class="aufbau__raster">
@@ -134,9 +135,9 @@
           <h3>Prepare</h3>
           <p>A floor is only as good as its substrate. We remove old coverings, grind and mill the concrete and cut joints where the floor will move later.</p>
           <ul class="schicht__leistungen">
-            <li><a href="#leistungen">Substrate preparation for concrete floors</a></li>
-            <li><a href="#leistungen">Demolition and removal</a></li>
-            <li><a href="#leistungen">Joint cutting and sealing</a></li>
+            <li><a href="services/substrate-preparation/">Substrate preparation for concrete floors</a></li>
+            <li><a href="services/demolition-and-removal/">Demolition and removal</a></li>
+            <li><a href="services/joint-cutting-and-sealing/">Joint cutting and sealing</a></li>
           </ul>
           <img class="schicht__bild" src="../assets/img/ankatec-fugenschneiden-beton-800.webp" srcset="../assets/img/ankatec-fugenschneiden-beton-800.webp 800w, ../assets/img/ankatec-fugenschneiden-beton-1400.webp 1400w" sizes="(min-width: 960px) 40vw, 100vw" width="1400" height="1884" alt="Worker cutting a joint in concrete with a joint saw" loading="lazy">
         </article>
@@ -146,8 +147,8 @@
           <p>We build the load-bearing layer. Concrete floors and industrial floors for halls and warehouses, screeds for every use, and exposed screed as a finished surface for homes, shops and offices.</p>
           <ul class="schicht__leistungen">
             <li><a href="services/industrial-floors/">Industrial floors</a></li>
-            <li><a href="#leistungen">Concrete floors</a></li>
-            <li><a href="#leistungen">Screeds of every kind</a></li>
+            <li><a href="services/concrete-floors/">Concrete floors</a></li>
+            <li><a href="services/screeds/">Screeds of every kind</a></li>
             <li><a href="services/exposed-screed/">Exposed screed</a></li>
           </ul>
           <img class="schicht__bild" src="../assets/img/ankatec-estrich-abziehen-800.webp" srcset="../assets/img/ankatec-estrich-abziehen-800.webp 800w, ../assets/img/ankatec-estrich-abziehen-1400.webp 1400w" sizes="(min-width: 960px) 40vw, 100vw" width="1400" height="933" alt="Freshly placed concrete being levelled with a vibrating screed" loading="lazy">
@@ -157,9 +158,9 @@
           <h3>Protect and maintain</h3>
           <p>Impregnation protects the floor against oil, water and abrasion. We repair damage in the concrete before it spreads. Regular cleaning keeps industrial floors in good condition for many years.</p>
           <ul class="schicht__leistungen">
-            <li><a href="#leistungen">Floor impregnation and sealing</a></li>
-            <li><a href="#leistungen">Concrete repair</a></li>
-            <li><a href="#leistungen">Industrial floor cleaning</a></li>
+            <li><a href="services/floor-sealing/">Floor impregnation and sealing</a></li>
+            <li><a href="services/concrete-repair/">Concrete repair</a></li>
+            <li><a href="services/industrial-floor-cleaning/">Industrial floor cleaning</a></li>
           </ul>
           <img class="schicht__bild" src="../assets/img/ankatec-grundierung-betonboden-800.webp" srcset="../assets/img/ankatec-grundierung-betonboden-800.webp 800w, ../assets/img/ankatec-grundierung-betonboden-1400.webp 1400w" sizes="(min-width: 960px) 40vw, 100vw" width="1400" height="933" alt="Primer being applied to a concrete floor with a broom" loading="lazy">
         </article>

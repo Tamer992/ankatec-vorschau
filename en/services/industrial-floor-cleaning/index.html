@@ -22,11 +22,11 @@
 <link rel="preload" href="../../../assets/fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="../../../assets/img/ankatec-produktionshalle-beschichteter-boden-1600.webp" imagesrcset="../../../assets/img/ankatec-produktionshalle-beschichteter-boden-900.webp 900w, ../../../assets/img/ankatec-produktionshalle-beschichteter-boden-1600.webp 1600w" imagesizes="100vw">
-<link rel="stylesheet" href="../../../assets/css/stil.css?v=57c4d0cb">
-<link rel="stylesheet" href="../../../assets/css/seiten.css?v=ea62ff24">
+<link rel="stylesheet" href="../../../assets/css/stil.css?v=6c244ca7">
+<link rel="stylesheet" href="../../../assets/css/seiten.css?v=bbb795f6">
 <script src="../../../assets/js/lib/gsap.min.js" defer></script>
 <script src="../../../assets/js/lib/ScrollTrigger.min.js" defer></script>
-<script src="../../../assets/js/seite.js?v=9a4e2faf" defer></script>
+<script src="../../../assets/js/seite.js?v=91b1ffcc" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HomeAndConstructionBusiness","@id":"https://www.ankatecgmbh.de/#firma","name":"ANKATEC GmbH","url":"https://www.ankatecgmbh.de/en/","telephone":"+49 176 70745105","email":"info@ankatecgmbh.de","image":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","logo":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","address":{"@type":"PostalAddress","streetAddress":"Fruchtbahnhofstraße 3-15","postalCode":"68159","addressLocality":"Mannheim","addressRegion":"Baden-Württemberg","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Germany"}],"sameAs":["https://www.instagram.com/ankatec_gmbh/","https://www.tiktok.com/@ankatec.gmbh"]},{"@type":"Service","name":"Industrial floor cleaning","serviceType":"Industrial floor cleaning","description":"Machine deep cleaning of industrial floors against tyre marks, oil, dust and old care films, followed by surface protection.","provider":{"@id":"https://www.ankatecgmbh.de/#firma"},"url":"https://www.ankatecgmbh.de/en/services/industrial-floor-cleaning/","areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Germany"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I remove tyre marks from a warehouse floor?","acceptedAnswer":{"@type":"Answer","text":"With a machine deep clean and a cleaning agent that dissolves rubber. We pre-treat marks that have soaked in deeply."}},{"@type":"Question","name":"Which machine cleans industrial floors?","acceptedAnswer":{"@type":"Answer","text":"A scrubber dryer scrubs the surface with cleaning solution and sucks up the dirty water straight away."}},{"@type":"Question","name":"Do you also clean epoxy-coated floors?","acceptedAnswer":{"@type":"Answer","text":"Yes. For coated floors we choose cleaning agents and pads that do not attack the coating."}},{"@type":"Question","name":"Does the hall have to be empty for cleaning?","acceptedAnswer":{"@type":"Answer","text":"Clear traffic routes are enough. We work section by section and agree the order with your operations."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ankatecgmbh.de/en/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://www.ankatecgmbh.de/en/services/"},{"@type":"ListItem","position":3,"name":"Industrial floor cleaning","item":"https://www.ankatecgmbh.de/en/services/industrial-floor-cleaning/"}]}]}</script>
 </head>
 <body class="unterseite">
@@ -45,7 +45,7 @@
     <nav class="nav" aria-label="Main menu">
       <ul class="nav__liste">
         <li class="nav__mehr">
-          <button class="nav__link" type="button" aria-expanded="false" aria-controls="mega" data-mega-knopf aria-current="page">Services</button>
+          <a class="nav__link" href="../" aria-expanded="false" aria-controls="mega" data-mega-knopf aria-current="page">Services</a>
         </li>
         <li><a class="nav__link" href="../../projects/">Projects</a></li>
         <li><a class="nav__link" href="../../about-ankatec/">About Ankatec</a></li>
@@ -76,7 +76,7 @@
 
 <div class="menue" id="menue" hidden data-menue>
   <nav class="menue__innen" aria-label="Menu">
-    <p class="menue__titel">Services</p>
+    <a class="menue__titel menue__titel--link" href="../">Services <span aria-hidden="true">→</span></a>
     <ul class="menue__liste menue__liste--klein">
       <li><a href="../substrate-preparation/">Substrate preparation for concrete floors</a></li><li><a href="../demolition-and-removal/">Demolition and removal</a></li><li><a href="../joint-cutting-and-sealing/">Joint cutting and sealing</a></li><li><a href="../industrial-floors/">Industrial floors</a></li><li><a href="../concrete-floors/">Concrete floors</a></li><li><a href="../screeds/">Screeds of every kind</a></li><li><a href="../exposed-screed/">Exposed screed</a></li><li><a href="../floor-sealing/">Floor impregnation and sealing</a></li><li><a href="../concrete-repair/">Concrete repair</a></li><li><a href="./">Industrial floor cleaning</a></li>
     </ul>
@@ -112,9 +112,18 @@
     <div class="einleitung__text zeigen"><p>Deep cleaning removes tyre marks, oil, dust and old care films from industrial floors that daily cleaning no longer shifts. Afterwards the surface is open and grippy again and ready for new protection.</p><p>ANKATEC cleans industrial floors in halls, warehouses and workshops in Mannheim, the Rhein-Neckar region and across Germany. With a scrubber dryer, the right cleaning agents and a follow-up impregnation, the floor stays clean for longer.</p></div>
   </section>
 
-  <section class="vorteile vorteile--zeilen" aria-labelledby="ablagerung-titel">
+  <section class="teile teile--ohne" aria-labelledby="teilleistungen-titel">
+    <div class="teile__kopf"><h2 id="teilleistungen-titel" class="zeigen">Scope of work</h2><p class="zeigen">This work is part of our industrial floor cleaning service.</p></div>
+    <ul class="teile__liste zeigen"><li><span>Machine deep cleaning</span></li><li><span>Removing tyre marks</span></li><li><span>Pre-treating oil stains</span></li><li><span>Picking up dust and cement haze</span></li><li><span>Stripping old care films</span></li><li><span>Impregnation after cleaning</span></li></ul>
+  </section>
+
+  <section class="vorteile vorteile--zeilen flaeche-blau" aria-labelledby="ablagerung-titel">
     <h2 id="ablagerung-titel" class="zeigen">What builds up on warehouse floors</h2>
     <dl class="vorteile__liste"><div class="zeigen"><dt>Tyre marks</dt><dd>We remove black marks from forklifts and pallet trucks by machine with a suitable cleaner.</dd></div><div class="zeigen"><dt>Oil and grease</dt><dd>We pre-treat stains that have soaked in so they release from the pores.</dd></div><div class="zeigen"><dt>Dust and cement film</dt><dd>Fine dust settles in open concrete and is picked up with the scrubber dryer.</dd></div><div class="zeigen"><dt>Old care films</dt><dd>Layers from earlier care products are removed before new protection goes on.</dd></div></dl>
+  </section>
+
+  <section class="bildband" aria-label="Photo">
+    <figure><img src="../../../assets/img/ankatec-flaechenreiniger-nass-1600.webp" srcset="../../../assets/img/ankatec-flaechenreiniger-nass-900.webp 900w, ../../../assets/img/ankatec-flaechenreiniger-nass-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Surface cleaner working with water on a dark floor" loading="lazy"><figcaption>Rotating nozzles loosen stubborn dirt with water pressure.</figcaption></figure>
   </section>
 
   <section class="vergleich flaeche-blau" aria-labelledby="art-titel">

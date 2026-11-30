@@ -22,11 +22,11 @@
 <link rel="preload" href="../../../assets/fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="../../../assets/img/ankatec-riss-im-beton-1400.webp" imagesrcset="../../../assets/img/ankatec-riss-im-beton-800.webp 800w, ../../../assets/img/ankatec-riss-im-beton-1400.webp 1400w" imagesizes="100vw">
-<link rel="stylesheet" href="../../../assets/css/stil.css?v=57c4d0cb">
-<link rel="stylesheet" href="../../../assets/css/seiten.css?v=ea62ff24">
+<link rel="stylesheet" href="../../../assets/css/stil.css?v=6c244ca7">
+<link rel="stylesheet" href="../../../assets/css/seiten.css?v=bbb795f6">
 <script src="../../../assets/js/lib/gsap.min.js" defer></script>
 <script src="../../../assets/js/lib/ScrollTrigger.min.js" defer></script>
-<script src="../../../assets/js/seite.js?v=9a4e2faf" defer></script>
+<script src="../../../assets/js/seite.js?v=91b1ffcc" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HomeAndConstructionBusiness","@id":"https://www.ankatecgmbh.de/#firma","name":"ANKATEC GmbH","url":"https://www.ankatecgmbh.de/en/","telephone":"+49 176 70745105","email":"info@ankatecgmbh.de","image":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","logo":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","address":{"@type":"PostalAddress","streetAddress":"Fruchtbahnhofstraße 3-15","postalCode":"68159","addressLocality":"Mannheim","addressRegion":"Baden-Württemberg","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Germany"}],"sameAs":["https://www.instagram.com/ankatec_gmbh/","https://www.tiktok.com/@ankatec.gmbh"]},{"@type":"Service","name":"Concrete repair","serviceType":"Concrete repair","description":"Concrete repair of cracks, spalled joint edges, spalling, hollow areas and worn surfaces, followed by protection.","provider":{"@id":"https://www.ankatecgmbh.de/#firma"},"url":"https://www.ankatecgmbh.de/en/services/concrete-repair/","areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Germany"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can cracks in a concrete floor be repaired?","acceptedAnswer":{"@type":"Answer","text":"Yes. Depending on the cause we close cracks with a structural resin bond or a permanently elastic seal. First we establish why the crack formed."}},{"@type":"Question","name":"Is a repair worthwhile or is a new floor better?","acceptedAnswer":{"@type":"Answer","text":"For isolated damage and wear a repair is worthwhile. If the slab no longer carries the load, we recommend a new floor."}},{"@type":"Question","name":"Can repairs be carried out while operations continue?","acceptedAnswer":{"@type":"Answer","text":"We repair in sections so parts of the hall stay usable. We agree the schedule with you."}},{"@type":"Question","name":"How long does a concrete repair last?","acceptedAnswer":{"@type":"Answer","text":"Once the cause is fixed and the surface is suitably protected, as long as the surrounding floor. We explain how to care for the surface afterwards."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ankatecgmbh.de/en/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://www.ankatecgmbh.de/en/services/"},{"@type":"ListItem","position":3,"name":"Concrete repair","item":"https://www.ankatecgmbh.de/en/services/concrete-repair/"}]}]}</script>
 </head>
 <body class="unterseite">
@@ -45,7 +45,7 @@
     <nav class="nav" aria-label="Main menu">
       <ul class="nav__liste">
         <li class="nav__mehr">
-          <button class="nav__link" type="button" aria-expanded="false" aria-controls="mega" data-mega-knopf aria-current="page">Services</button>
+          <a class="nav__link" href="../" aria-expanded="false" aria-controls="mega" data-mega-knopf aria-current="page">Services</a>
         </li>
         <li><a class="nav__link" href="../../projects/">Projects</a></li>
         <li><a class="nav__link" href="../../about-ankatec/">About Ankatec</a></li>
@@ -76,7 +76,7 @@
 
 <div class="menue" id="menue" hidden data-menue>
   <nav class="menue__innen" aria-label="Menu">
-    <p class="menue__titel">Services</p>
+    <a class="menue__titel menue__titel--link" href="../">Services <span aria-hidden="true">→</span></a>
     <ul class="menue__liste menue__liste--klein">
       <li><a href="../substrate-preparation/">Substrate preparation for concrete floors</a></li><li><a href="../demolition-and-removal/">Demolition and removal</a></li><li><a href="../joint-cutting-and-sealing/">Joint cutting and sealing</a></li><li><a href="../industrial-floors/">Industrial floors</a></li><li><a href="../concrete-floors/">Concrete floors</a></li><li><a href="../screeds/">Screeds of every kind</a></li><li><a href="../exposed-screed/">Exposed screed</a></li><li><a href="../floor-sealing/">Floor impregnation and sealing</a></li><li><a href="./">Concrete repair</a></li><li><a href="../industrial-floor-cleaning/">Industrial floor cleaning</a></li>
     </ul>
@@ -108,14 +108,23 @@
     <div class="einleitung__text zeigen"><p>Concrete repair fixes cracks, breakouts, spalling and worn surfaces so the floor carries loads again and is sealed. The earlier the repair, the smaller the intervention.</p><p>ANKATEC repairs concrete floors in halls, garages, workshops and yards in Mannheim, the Rhine-Neckar area and across Germany. Afterwards we protect the surface with a suitable impregnation or coating.</p></div>
   </section>
 
-  <section class="vorteile vorteile--zeilen flaeche-blau" aria-labelledby="schaden-titel">
+  <section class="teile teile--ohne flaeche-blau" aria-labelledby="teilleistungen-titel">
+    <div class="teile__kopf"><h2 id="teilleistungen-titel" class="zeigen">Scope of work</h2><p class="zeigen">This work is part of our concrete repair service.</p><p class="teile__fach">The <a href="https://deutsche-bauchemie.de/" rel="noopener">Deutsche Bauchemie</a> association provides background on materials for protection and repair.</p></div>
+    <ul class="teile__liste zeigen"><li><span>Resin-filling or elastically sealing cracks</span></li><li><span>Rebuilding joint edges</span></li><li><span>Reprofiling spalled areas</span></li><li><span>Replacing hollow spots</span></li><li><span>Grinding and hardening surfaces</span></li><li><span>Protecting the surface</span></li></ul>
+  </section>
+
+  <section class="vorteile vorteile--zeilen" aria-labelledby="schaden-titel">
     <h2 id="schaden-titel" class="zeigen">Types of damage and what we do</h2>
     <dl class="vorteile__liste"><div class="zeigen"><dt>Cracks</dt><dd>We open and clean the crack and, depending on the cause, close it with a structural resin bond or a permanently elastic seal.</dd></div><div class="zeigen"><dt>Spalled joint edges</dt><dd>The edge is recut, rebuilt with repair mortar and the joint is sealed again.</dd></div><div class="zeigen"><dt>Spalling</dt><dd>Loose pieces are removed and the area is reprofiled with repair mortar and levelled.</dd></div><div class="zeigen"><dt>Worn surfaces</dt><dd>We grind the surface, consolidate it and protect it with impregnation or coating.</dd></div><div class="zeigen"><dt>Hollow areas</dt><dd>We locate areas that sound hollow, remove them and rebuild them with solid material.</dd></div></dl>
   </section>
 
-  <section class="ablauf-zeile" aria-labelledby="ablauf-titel">
+  <section class="ablauf-zeile flaeche-blau" aria-labelledby="ablauf-titel">
     <h2 id="ablauf-titel" class="zeigen">How we work</h2>
     <dl class="ablauf-zeile__liste zeigen"><div><dt>Inspect</dt><dd>We record, measure and photograph all damage.</dd></div><div><dt>Find the cause</dt><dd>Load, moisture, joint layout or substrate: first the cause, then the repair.</dd></div><div><dt>Repair</dt><dd>In sections, so parts of the floor stay usable.</dd></div><div><dt>Protect</dt><dd>Impregnation or coating seals the repaired surface.</dd></div></dl>
+  </section>
+
+  <section class="bildband" aria-label="Photo">
+    <figure><img src="../../../assets/img/ankatec-rosenberg-abziehen-1600.webp" srcset="../../../assets/img/ankatec-rosenberg-abziehen-900.webp 900w, ../../../assets/img/ankatec-rosenberg-abziehen-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Team member levelling the new floor layer with a straightedge" loading="lazy"><figcaption>Rosenberg: while repairing an industrial floor we level the new layer.</figcaption></figure>
   </section>
 
   <section class="vorteile vorteile--gegen" aria-labelledby="entscheid-titel">

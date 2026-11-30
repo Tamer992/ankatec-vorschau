@@ -22,11 +22,11 @@
 <link rel="preload" href="../../../assets/fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="../../../assets/img/ankatec-abbruch-presslufthammer-1400.webp" imagesrcset="../../../assets/img/ankatec-abbruch-presslufthammer-800.webp 800w, ../../../assets/img/ankatec-abbruch-presslufthammer-1400.webp 1400w" imagesizes="100vw">
-<link rel="stylesheet" href="../../../assets/css/stil.css?v=57c4d0cb">
-<link rel="stylesheet" href="../../../assets/css/seiten.css?v=ea62ff24">
+<link rel="stylesheet" href="../../../assets/css/stil.css?v=6c244ca7">
+<link rel="stylesheet" href="../../../assets/css/seiten.css?v=bbb795f6">
 <script src="../../../assets/js/lib/gsap.min.js" defer></script>
 <script src="../../../assets/js/lib/ScrollTrigger.min.js" defer></script>
-<script src="../../../assets/js/seite.js?v=9a4e2faf" defer></script>
+<script src="../../../assets/js/seite.js?v=91b1ffcc" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HomeAndConstructionBusiness","@id":"https://www.ankatecgmbh.de/#firma","name":"ANKATEC GmbH","url":"https://www.ankatecgmbh.de/en/","telephone":"+49 176 70745105","email":"info@ankatecgmbh.de","image":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","logo":"https://www.ankatecgmbh.de/assets/img/ankatec-logo.webp","address":{"@type":"PostalAddress","streetAddress":"Fruchtbahnhofstraße 3-15","postalCode":"68159","addressLocality":"Mannheim","addressRegion":"Baden-Württemberg","addressCountry":"DE"},"areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Germany"}],"sameAs":["https://www.instagram.com/ankatec_gmbh/","https://www.tiktok.com/@ankatec.gmbh"]},{"@type":"Service","name":"Demolition and removal","serviceType":"Demolition and removal","description":"Demolition and removal of tiles, screed, coatings and adhesive residue, with a clean base floor handed over.","provider":{"@id":"https://www.ankatecgmbh.de/#firma"},"url":"https://www.ankatecgmbh.de/en/services/demolition-and-removal/","areaServed":[{"@type":"City","name":"Mannheim"},{"@type":"City","name":"Ludwigshafen am Rhein"},{"@type":"City","name":"Heidelberg"},{"@type":"City","name":"Worms"},{"@type":"City","name":"Darmstadt"},{"@type":"City","name":"Speyer"},{"@type":"City","name":"Frankenthal"},{"@type":"City","name":"Bad Dürkheim"},{"@type":"City","name":"Neustadt an der Weinstraße"},{"@type":"City","name":"Kaiserslautern"},{"@type":"City","name":"Landau"},{"@type":"City","name":"Heppenheim"},{"@type":"City","name":"Lampertheim"},{"@type":"City","name":"Weinheim"},{"@type":"City","name":"Schwetzingen"},{"@type":"City","name":"Wiesloch"},{"@type":"City","name":"Sinsheim"},{"@type":"Country","name":"Germany"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does it take to remove screed?","acceptedAnswer":{"@type":"Answer","text":"That depends on area, thickness and material. After the site visit we state the duration in the quote."}},{"@type":"Question","name":"Can screed over underfloor heating be removed?","acceptedAnswer":{"@type":"Answer","text":"Yes. First we clarify whether the heating pipes are to be kept. We then work with lighter equipment and expose the pipes carefully."}},{"@type":"Question","name":"Who takes care of the rubble?","acceptedAnswer":{"@type":"Answer","text":"We sort the rubble by material and arrange its removal. Disposal appears as a separate item in the quote."}},{"@type":"Question","name":"What happens if old adhesives contain hazardous substances?","acceptedAnswer":{"@type":"Answer","text":"If we suspect this, we have a sample tested. Contaminated layers are removed by a specialist firm licensed for the work."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ankatecgmbh.de/en/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://www.ankatecgmbh.de/en/services/"},{"@type":"ListItem","position":3,"name":"Demolition and removal","item":"https://www.ankatecgmbh.de/en/services/demolition-and-removal/"}]}]}</script>
 </head>
 <body class="unterseite">
@@ -45,7 +45,7 @@
     <nav class="nav" aria-label="Main menu">
       <ul class="nav__liste">
         <li class="nav__mehr">
-          <button class="nav__link" type="button" aria-expanded="false" aria-controls="mega" data-mega-knopf aria-current="page">Services</button>
+          <a class="nav__link" href="../" aria-expanded="false" aria-controls="mega" data-mega-knopf aria-current="page">Services</a>
         </li>
         <li><a class="nav__link" href="../../projects/">Projects</a></li>
         <li><a class="nav__link" href="../../about-ankatec/">About Ankatec</a></li>
@@ -76,7 +76,7 @@
 
 <div class="menue" id="menue" hidden data-menue>
   <nav class="menue__innen" aria-label="Menu">
-    <p class="menue__titel">Services</p>
+    <a class="menue__titel menue__titel--link" href="../">Services <span aria-hidden="true">→</span></a>
     <ul class="menue__liste menue__liste--klein">
       <li><a href="../substrate-preparation/">Substrate preparation for concrete floors</a></li><li><a href="./">Demolition and removal</a></li><li><a href="../joint-cutting-and-sealing/">Joint cutting and sealing</a></li><li><a href="../industrial-floors/">Industrial floors</a></li><li><a href="../concrete-floors/">Concrete floors</a></li><li><a href="../screeds/">Screeds of every kind</a></li><li><a href="../exposed-screed/">Exposed screed</a></li><li><a href="../floor-sealing/">Floor impregnation and sealing</a></li><li><a href="../concrete-repair/">Concrete repair</a></li><li><a href="../industrial-floor-cleaning/">Industrial floor cleaning</a></li>
     </ul>
@@ -107,12 +107,17 @@
     <figure><img src="../../../assets/img/ankatec-abbruch-presslufthammer-1400.webp" srcset="../../../assets/img/ankatec-abbruch-presslufthammer-800.webp 800w, ../../../assets/img/ankatec-abbruch-presslufthammer-1400.webp 1400w" sizes="100vw" width="1400" height="1050" alt="Worker in a hard hat breaking up concrete with a demolition hammer" loading="lazy"><figcaption>Demolition with a breaker: we remove old layers down to the sound substrate.</figcaption></figure>
   </section>
 
-  <section class="einleitung einleitung--zwei flaeche-blau" aria-label="Introduction">
+  <section class="teile teile--ohne flaeche-blau" aria-labelledby="teilleistungen-titel">
+    <div class="teile__kopf"><h2 id="teilleistungen-titel" class="zeigen">Scope of work</h2><p class="zeigen">This work is part of our demolition and removal service.</p><p class="teile__fach"><a href="https://www.bgbau.de/" rel="noopener">BG BAU</a>, the German construction trade association, provides rules for working safely with dust during demolition.</p></div>
+    <ul class="teile__liste zeigen"><li><span>Removing tiles and natural stone</span></li><li><span>Breaking out screed</span></li><li><span>Milling off coatings</span></li><li><span>Grinding off adhesive residue</span></li><li><span>Sorting and hauling away rubble</span></li><li><span>Handing over a swept bare floor</span></li></ul>
+  </section>
+
+  <section class="einleitung einleitung--zwei" aria-label="Introduction">
     <p class="einleitung__gross zeigen">Before a new floor can go in, the old one has to come out. We remove tiles, screed, coatings and adhesive residue and leave a clean, sound base floor.</p>
     <p class="einleitung__klein zeigen">ANKATEC carries out floor demolition in flats, commercial premises and halls in Mannheim, the Rhein-Neckar region and across Germany. We sort the rubble by material so it can be disposed of properly.</p>
   </section>
 
-  <section class="begriffe" aria-labelledby="entfernen-titel">
+  <section class="begriffe flaeche-blau" aria-labelledby="entfernen-titel">
     <div class="begriffe__kopf">
       <h2 id="entfernen-titel" class="zeigen">What we remove</h2>
       <p class="zeigen">From a single room to an entire hall. The right technique depends on the material and the substrate underneath.</p>
@@ -120,7 +125,7 @@
     <ul class="begriffe__liste zeigen"><li>Tiles</li><li>Natural stone slabs</li><li>Cement screed</li><li>Flowing screed</li><li>Parquet and adhesive residue</li><li>Carpet and PVC</li><li>Epoxy resin coatings</li><li>Old paint coats</li><li>Insulation layers</li></ul>
   </section>
 
-  <section class="schritte flaeche-blau" aria-labelledby="schritte-titel">
+  <section class="schritte" aria-labelledby="schritte-titel">
     <div class="schritte__foto"><img src="../../../assets/img/ankatec-abbruch-beton-schneiden-1600.webp" srcset="../../../assets/img/ankatec-abbruch-beton-schneiden-900.webp 900w, ../../../assets/img/ankatec-abbruch-beton-schneiden-1600.webp 1600w" sizes="(min-width: 860px) 42vw, 100vw" width="1600" height="1067" alt="Worker cutting out a concrete section with a cut-off saw" loading="lazy"><p class="schritte__ort">We cut concrete sections out cleanly before removing them</p></div>
     <div class="schritte__text">
       <h2 id="schritte-titel" class="zeigen">How demolition works</h2>
@@ -128,7 +133,7 @@
     </div>
   </section>
 
-  <section class="vorteile vorteile--zeilen" aria-labelledby="vorteile-titel">
+  <section class="vorteile vorteile--zeilen flaeche-blau" aria-labelledby="vorteile-titel">
     <h2 id="vorteile-titel" class="zeigen">Demolition and new build-up from one company</h2>
     <dl class="vorteile__liste"><div class="zeigen"><dt>One contract for the whole floor</dt><dd>Demolition, substrate and new floor are all handled by us. No scheduling between different firms.</dd></div><div class="zeigen"><dt>Clean base floor</dt><dd>We hand over a surface on which screed or coating can go straight on.</dd></div><div class="zeigen"><dt>Protected surroundings</dt><dd>Covers and dust barriers keep the rest of the building clean.</dd></div><div class="zeigen"><dt>Predictable duration</dt><dd>After the site visit we tell you how long the demolition will take.</dd></div></dl>
   </section>
