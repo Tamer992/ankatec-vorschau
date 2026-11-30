@@ -374,3 +374,5 @@
 .region .weitere__pfeil { color: var(--blau); transition: transform 380ms var(--aus); }
 @media (max-width: 1180px) { .regionen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .regionen { grid-template-columns: 1fr; } }
+.fehler__en { margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--linie); }
+.fehler__titel { font-size: clamp(1.75rem, 2.6vw, 2.5rem); line-height: 1.1; }
